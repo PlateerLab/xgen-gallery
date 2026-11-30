@@ -1024,3 +1024,25 @@ img {
 @keyframes decisiveSatin { from { transform: translate3d(-2%, 1.5%, 0) scale(1); } to { transform: translate3d(2%, -1.5%, 0) scale(1.05); } }
 @media (prefers-reduced-motion: reduce) { .decisive-satin { animation: none; } }
 
+
+/* 블로그 본문 이미지 두 장 나란히 — flex-grow 를 각 이미지 가로세로비로 줘서 높이를 맞춘다. 좁은 화면에서는 세로로 쌓는다. */
+.blog-prose p.blog-img-pair {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.blog-prose p.blog-img-pair > img {
+    flex-shrink: 1;
+    flex-basis: 0;
+    width: 0;
+    min-width: 0;
+    margin: 0;
+}
+@media (max-width: 620px) {
+    .blog-prose p.blog-img-pair { flex-direction: column; align-items: center; gap: 12px; }
+    .blog-prose p.blog-img-pair > img { flex: none !important; width: 100%; max-width: 340px; }
+}

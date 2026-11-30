@@ -13,9 +13,9 @@ draft: false
 
 **XGEN**, Plateer's enterprise Agentic AI Platform, has received **AI-MASTER**, a private-sector AI trustworthiness certification administered by the Korea Artificial Intelligence Industry Association (AIIA), in the AI product category. The certificate was issued on 27 November 2026 (certificate no. AIMST-GPO-2026001), and XGEN is the first AI platform in Korea to receive it.
 
-<p><img src="/blog/ai-master-certification-verify.webp" alt="AI-MASTER certification lookup result from the Korea Artificial Intelligence Industry Association, showing category AI-MASTER, type AI developer (ASP), certification code AIMST-GPO-2026001, date of certification 2026.11.27., company Plateer Inc., and product type Governance, Process, Outcome. The page is in Korean." width="408" height="702" style="width:408px" loading="lazy"></p>
+<p class="blog-img-pair"><img src="/blog/ai-master-certification-list.webp" alt="Plateer Inc. card in the certified company list on the official AI-MASTER site, showing certified product XGEN V1.0, product type Governance, Process, Outcome, and date of certification 2026.11.27. The page is in Korean." width="310" height="447" style="flex-grow:0.6935" loading="lazy"><img src="/blog/ai-master-certification-verify.webp" alt="AI-MASTER certification lookup result from the Korea Artificial Intelligence Industry Association, showing category AI-MASTER, type AI developer (ASP), certification code AIMST-GPO-2026001, date of certification 2026.11.27., company Plateer Inc., and product type Governance, Process, Outcome. The page is in Korean." width="408" height="702" style="flex-grow:0.5812" loading="lazy"></p>
 
-*Certification lookup on the official AI-MASTER site (in Korean). You can verify it on the [certification lookup page](https://ai-master.kr/sub03/sub01_view.php?no=126).*
+*The certified company list (left) and the QR code lookup result (right) on the official AI-MASTER site (in Korean). You can verify it on the [certification lookup page](https://ai-master.kr/sub03/sub01.php).*
 
 ## Assessment criteria and process
 
