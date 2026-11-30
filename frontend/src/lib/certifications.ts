@@ -35,10 +35,10 @@ export interface Certification {
 /** 인증일 최신순. */
 export const CERTIFICATIONS: Certification[] = [
     {
-        /* 인증서 원본(2026.11.27 발급) 기재 사항을 그대로 옮긴다. 인증 대상 표기는 「XGEN V1.0」. */
+        /* 인증서 원본(2026.11.27 발급) 기재 사항을 그대로 옮긴다. 인증서 인증 대상 표기는 「XGEN V1.0」이나, 화면 카드명은 「XGEN」으로 표기(요청). */
         kind: "ai",
-        name: "XGEN V1.0",
-        nameEn: "XGEN V1.0",
+        name: "XGEN",
+        nameEn: "XGEN",
         no: "AIMST-GPO-2026001",
         grade: "AI-MASTER",
         gradeEn: "AI-MASTER",
