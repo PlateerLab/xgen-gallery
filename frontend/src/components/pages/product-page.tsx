@@ -55,8 +55,8 @@ import { XgenAgentInterop } from "@/components/product-xgen/agent-interop";
 
 /** 히어로 직후 트러스트 바 — 인증·운영·도입 실적(대외 공개 사실만). */
 const TRUST: { icon: LucideIcon; label: string; sub: string }[] = [
-    { icon: BadgeCheck, label: "GS인증 1등급", sub: "국가 공인 품질인증 · TTA" },
     { icon: ShieldCheck, label: "AI-MASTER", sub: "AI 신뢰성 인증 획득" },
+    { icon: BadgeCheck, label: "GS인증 1등급", sub: "국가 공인 품질인증 · TTA" },
     { icon: Server, label: "온프레미스 · 망분리", sub: "Air-gap 배포 지원" },
     { icon: Building2, label: "제주은행 등 도입", sub: "금융 · 공공 · 커머스" },
 ];

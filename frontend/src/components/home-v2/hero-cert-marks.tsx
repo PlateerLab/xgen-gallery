@@ -10,9 +10,10 @@ import { localeHref } from "@/lib/locale-path";
  * 배경판 없이 키 비주얼 위에 바로 올린다. 글자는 옅은 그림자로 밝은 영상 구간에서도 읽히게 하고,
  * hover 때는 화살표만 오른쪽으로 움직인다.
  */
-export function HeroCertMarks({ locale }: { locale: Locale }) {
+export function HeroCertMarks({ locale, variant = "home" }: { locale: Locale; variant?: "home" | "product" }) {
     const ko = locale === "ko";
-    const items = [
+    const product = variant === "product";
+    const base = [
         {
             key: "gs",
             src: "/gs-seal.png",
@@ -20,7 +21,9 @@ export function HeroCertMarks({ locale }: { locale: Locale }) {
             h: 264,
             alt: ko ? "XGEN GS 인증 1등급 마크" : "XGEN GS certification Grade 1 mark",
             title: ko ? "GS 인증 1등급" : "GS Grade 1",
-            sub: ko ? "소프트웨어 품질인증" : "Software quality certification",
+            sub: product
+                ? (ko ? "국가 공인 소프트웨어 품질인증" : "National software quality certification")
+                : (ko ? "소프트웨어 품질인증" : "Software quality certification"),
         },
         {
             key: "am",
@@ -29,15 +32,19 @@ export function HeroCertMarks({ locale }: { locale: Locale }) {
             h: 118,
             alt: ko ? "XGEN AI-MASTER 인증 마크" : "XGEN AI-MASTER certification mark",
             title: "AI-MASTER",
-            sub: ko ? "AI 신뢰성 인증" : "AI reliability certification",
+            sub: product
+                ? (ko ? "AI 플랫폼 영역 국내 최초 인증" : "First AI platform certified in Korea")
+                : (ko ? "AI 신뢰성 인증" : "AI reliability certification"),
         },
     ];
+    // 제품 페이지(/product/xgen)는 AI-MASTER를 앞에 두고, 홍보 카피(국내 최초)가 모바일에서도 보이게 한다.
+    const items = product ? [base[1], base[0]] : base;
 
     return (
         <Link
             href={localeHref(locale, "/product/xgen/security#certification")}
-            className="group relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-3 py-1 [text-shadow:0_1px_8px_rgba(3,7,18,0.55)] sm:gap-6 sm:mt-6"
-            aria-label={ko ? "XGEN 인증 내용 보기: GS 인증 1등급, AI-MASTER" : "View XGEN certifications: GS Grade 1, AI-MASTER"}
+            className={`group relative z-10 mx-auto ${product ? "mt-10" : "mt-4"} flex w-fit max-w-full items-center gap-3 py-1 [text-shadow:0_1px_8px_rgba(3,7,18,0.55)] sm:gap-6 ${product ? "sm:mt-12 lg:mt-8" : "sm:mt-6"}`}
+            aria-label={ko ? `XGEN 인증 내용 보기: ${items.map((x) => `${x.title} ${x.sub}`).join(", ")}` : `View XGEN certifications: ${items.map((x) => `${x.title}, ${x.sub}`).join("; ")}`}
         >
             {items.map((it, i) => (
                 <span key={it.key} className={`flex min-w-0 items-center gap-2 sm:gap-3 ${i > 0 ? "border-l border-white/15 pl-3 sm:pl-6" : ""}`}>
@@ -47,7 +54,7 @@ export function HeroCertMarks({ locale }: { locale: Locale }) {
                     </span>
                     <span className="min-w-0 leading-tight">
                         <span className="block whitespace-nowrap text-[13px] font-semibold text-white sm:text-[14px]">{it.title}</span>
-                        <span className="mt-0.5 hidden text-[12.5px] text-white/60 sm:block">{it.sub}</span>
+                        <span className={`mt-0.5 text-[12.5px] ${product ? (it.key === "am" ? "block font-medium text-[#5fd0ff]" : "block text-white/65") : "hidden text-white/60 sm:block"}`}>{it.sub}</span>
                     </span>
                 </span>
             ))}

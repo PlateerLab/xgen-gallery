@@ -22,8 +22,8 @@ export const PRODUCT_EN = {
     ],
 
     trust: [
-        ["GS certification, Grade 1", "National quality certification · TTA"],
         ["AI-MASTER", "AI reliability certification awarded"],
+        ["GS certification, Grade 1", "National quality certification · TTA"],
         ["On-premise · air-gapped", "Air-gap deployment supported"],
         ["Deployed at Jeju Bank and others", "Finance · public sector · commerce"],
     ] as [string, string][],

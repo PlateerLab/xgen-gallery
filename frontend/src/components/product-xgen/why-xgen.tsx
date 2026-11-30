@@ -8,6 +8,7 @@
  * prefers-reduced-motion 이면 모두 정지 상태로 보인다.
  */
 
+import { HeroCertMarks } from "@/components/home-v2/hero-cert-marks";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -276,7 +277,7 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
     return (
         <section
             data-nav-theme="dark"
-            className="kv-hero why-hero-tall relative overflow-hidden bg-black text-white"
+            className="kv-hero why-hero-tall why-hero-cert relative overflow-hidden bg-black text-white"
         >
             {/* 배경 — 검정 바탕 위 파티클 흐름 (xgen.im 키비주얼) */}
             <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
@@ -284,7 +285,7 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,#000_0%,rgba(0,0,0,0.35)_16%,rgba(0,0,0,0)_50%,rgba(0,0,0,0.6)_82%,#000_100%)]" />
             </div>
 
-            <div className="kv-fill relative mx-auto flex min-h-[880px] w-full max-w-7xl flex-col items-center px-6 pb-16 lg:pb-24 pt-[calc(var(--nav-h,84px)+64px)] text-center lg:pt-[calc(var(--nav-h,84px)+88px)]">
+            <div className="kv-fill relative mx-auto flex min-h-[880px] w-full max-w-7xl flex-col items-center px-6 pb-16 lg:pb-12 pt-[calc(var(--nav-h,84px)+64px)] text-center lg:pt-[calc(var(--nav-h,84px)+64px)]">
                 <p className="why-in why-d1 font-mono text-[13px] uppercase tracking-[0.18em] text-white/75 md:text-[14px]">
                     {t.heroEyebrow}
                 </p>
@@ -317,7 +318,7 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
 
                 {/* AX 진화 4단계 — 파티클 띠의 색 흐름(회색→노랑→보라→시안)과 같은 순서로 순환 */}
                 {/* 물결 띠 — 데모 요청하기 버튼과 4단계 바 사이 정중앙에 XGEN */}
-                <div className="why-in why-d5 relative mt-10 flex min-h-[220px] w-full max-w-5xl flex-1 items-center justify-center sm:min-h-[300px] lg:min-h-[340px]">
+                <div className="why-in why-d5 relative mt-10 flex min-h-[220px] w-full max-w-5xl flex-1 items-center justify-center sm:min-h-[300px] lg:min-h-[200px]">
                     <div aria-hidden className="why-band pointer-events-none absolute left-1/2 top-1/2 h-[260px] w-screen -translate-x-1/2 -translate-y-1/2 sm:h-[360px] lg:h-[440px]">
                         <video className="h-full w-full object-cover" src="/product/why/hero-td310-aurora.mp4" poster="/product/why/hero-td310-aurora-poster.jpg" autoPlay muted loop playsInline preload="auto" />
                     </div>
@@ -341,6 +342,11 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
                             </span>
                         </div>
                     ))}
+                </div>
+
+                {/* 인증 마크 띠 — 로고 옆에 카피(AI-MASTER 국내 최초 · GS 1등급), 메인 인트로와 같은 컴포넌트 */}
+                <div className="why-in why-d5 w-full">
+                    <HeroCertMarks locale={locale} variant="product" />
                 </div>
             </div>
         </section>
