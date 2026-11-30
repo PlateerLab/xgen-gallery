@@ -23,6 +23,8 @@ const T: Record<
         amAlt: string;
         amBody: string;
         amFacts: string[];
+        /** AI-MASTER 평가 3축 — 인증 현황 목록의 표기 그대로(한·영 동일) */
+        amChips: string[];
         /** 인증서 보기 — GS·AI-MASTER 카드 공통 */
         amCertLink: string;
         amPostLink: string;
@@ -43,6 +45,7 @@ const T: Record<
         amSub: "AI 신뢰성 인증 · AI 제품 부문",
         amAlt: "AI-MASTER CERTIFIED 인증 마크",
         amBody: "한국인공지능산업협회(AIIA)가 운영하는 민간 AI 신뢰성 인증 AI-MASTER를 받았습니다. 「AI-MASTER 인증 기준」에 따라 신뢰성·윤리성·강건성 측면에서 적합하다고 인증받았습니다.",
+        amChips: ["Governance", "Process", "Outcome"],
         amFacts: [
             "평가 기준: EU Trustworthy AI 7대 원칙 · ISO/IEC 국제표준 · 국가 AI 윤리기준",
             "평가 영역: AI 거버넌스 · 제품 개발·운영 프로세스 · 시스템",
@@ -77,6 +80,7 @@ const T: Record<
         amSub: "AI reliability certification · AI product category",
         amAlt: "AI-MASTER CERTIFIED mark",
         amBody: "XGEN has been awarded AI-MASTER, a private-sector AI reliability certification run by the Korea Artificial Intelligence Industry Association (AIIA). It was certified as compliant in reliability, ethics, and robustness under the AI-MASTER Certification Criteria.",
+        amChips: ["Governance", "Process", "Outcome"],
         amFacts: [
             "Criteria: EU Trustworthy AI seven principles · ISO/IEC international standards · National AI Ethics Guidelines",
             "Scope: AI governance · product development and operations processes · system",
@@ -244,6 +248,17 @@ export function CertificationQuality({
                         {t.dateLabel}: {am.date}
                     </span>
                 </p>
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                    {t.amChips.map((c) => (
+                        <span
+                            key={c}
+                            className="rounded-full border border-[var(--color-line)] bg-white px-3 py-1 text-[12.5px] font-semibold text-[var(--color-ink-muted)]"
+                        >
+                            {c}
+                        </span>
+                    ))}
+                </div>
 
                 <ul className="mt-5 space-y-2.5 border-t border-[#dfeaff] pt-4">
                     {aiMasterFacts.map((f) => (
