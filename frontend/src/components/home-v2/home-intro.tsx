@@ -6,7 +6,6 @@ import { CommerceVisual } from "@/components/home-v2/commerce-visual";
 import { PolarVisual } from "@/components/home-v2/polar-visual";
 import { OntlasVisual } from "@/components/home-v2/ontlas-visual";
 import { EnterpriseVisual } from "@/components/home-v2/enterprise-visual";
-import { HeroCertMarks } from "@/components/home-v2/hero-cert-marks";
 import { IntroStickyNav } from "@/components/home-v2/intro-sticky-nav";
 import { PlateerCustomerBand } from "@/components/home-v2/plateer-customer-band";
 import { ProvenPerformance } from "@/components/home-v2/proven-performance";
@@ -434,10 +433,7 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
                             </div>
                             
                         </div>
-                        <div>
-                            <EnterpriseVisual locale={locale} overlayImg={P.hero.main.img} overlayAlt={P.hero.main.alt[locale]} />
-                            <HeroCertMarks locale={locale} />
-                        </div>
+                        <EnterpriseVisual locale={locale} overlayImg={P.hero.main.img} overlayAlt={P.hero.main.alt[locale]} />
                     </div>,
                     <div key="redteam" className={`${PAD} grid items-center gap-12 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:gap-14`}>
                         <div>
