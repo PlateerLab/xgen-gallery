@@ -7,7 +7,8 @@ import { localeHref } from "@/lib/locale-path";
  * 메인 히어로 1번 슬라이드(XGEN) 키 비주얼 아래 인증 마크 띠 — GS 1등급 · AI-MASTER.
  * 두 마크 모두 남색 계열 원본이라 검정 바탕에서는 묻힌다. 색을 바꾸지 않고(인증 마크 원형 유지)
  * 작은 흰 판 위에 올려 어두운 히어로에서도 읽히게 한다. 띠 전체가 인증 상세로 가는 링크다.
- * 바깥 테두리는 두지 않고 반투명 바탕만으로 띠를 구분한다(hover 때 바탕만 조금 진해짐).
+ * 배경판 없이 키 비주얼 위에 바로 올린다. 글자는 옅은 그림자로 밝은 영상 구간에서도 읽히게 하고,
+ * hover 때는 화살표만 오른쪽으로 움직인다.
  */
 export function HeroCertMarks({ locale }: { locale: Locale }) {
     const ko = locale === "ko";
@@ -35,7 +36,7 @@ export function HeroCertMarks({ locale }: { locale: Locale }) {
     return (
         <Link
             href={localeHref(locale, "/product/xgen/security#certification")}
-            className="group relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-3 rounded-2xl bg-[#0b1224]/60 py-2 pl-2 pr-3 sm:gap-6 sm:py-2.5 sm:pl-2.5 sm:pr-4 backdrop-blur-md transition hover:bg-[#0b1224]/75 sm:mt-6"
+            className="group relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-3 py-1 [text-shadow:0_1px_8px_rgba(3,7,18,0.55)] sm:gap-6 sm:mt-6"
             aria-label={ko ? "XGEN 인증 내용 보기: GS 인증 1등급, AI-MASTER" : "View XGEN certifications: GS Grade 1, AI-MASTER"}
         >
             {items.map((it, i) => (
