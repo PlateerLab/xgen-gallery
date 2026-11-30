@@ -826,8 +826,6 @@ img {
 .why-hero-bg { background: url(/product/why/hero-particle.webp) no-repeat 50% 50% / 190% auto; animation: whyHeroDrift 18s ease-in-out infinite; }
 @media (min-width: 1024px) {
   .kv-hero.why-hero-tall { height: max(1000px, min(100vh, 1120px)) !important; }
-  /* /product/xgen 은 인증 마크 띠(AI-MASTER·GS)까지 히어로 안에 들어가도록 80px 더 높게 */
-  .kv-hero.why-hero-tall.why-hero-cert { height: max(1080px, min(100vh, 1160px)) !important; }
   .why-hero-bg { background-size: min(1800px, 112%) auto; }
 }
 @media (prefers-reduced-motion: reduce) { .why-hero-bg { animation: none; } }

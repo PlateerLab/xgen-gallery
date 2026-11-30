@@ -10,7 +10,7 @@ import { localeHref } from "@/lib/locale-path";
  * 배경판 없이 키 비주얼 위에 바로 올린다. 글자는 옅은 그림자로 밝은 영상 구간에서도 읽히게 하고,
  * hover 때는 화살표만 오른쪽으로 움직인다.
  */
-export function HeroCertMarks({ locale, variant = "home" }: { locale: Locale; variant?: "home" | "product" }) {
+export function HeroCertMarks({ locale, variant = "home", compact = false }: { locale: Locale; variant?: "home" | "product"; compact?: boolean }) {
     const ko = locale === "ko";
     const product = variant === "product";
     const base = [
@@ -43,7 +43,7 @@ export function HeroCertMarks({ locale, variant = "home" }: { locale: Locale; va
     return (
         <Link
             href={localeHref(locale, "/product/xgen/security#certification")}
-            className={`group relative z-10 mx-auto ${product ? "mt-10" : "mt-4"} flex w-fit max-w-full items-center gap-3 py-1 [text-shadow:0_1px_8px_rgba(3,7,18,0.55)] sm:gap-6 ${product ? "sm:mt-12 lg:mt-8" : "sm:mt-6"}`}
+            className={`group relative z-10 mx-auto ${compact ? "mt-0" : product ? "mt-10" : "mt-4"} flex w-fit max-w-full items-center gap-3 py-1 [text-shadow:0_1px_8px_rgba(3,7,18,0.55)] sm:gap-6 ${compact ? "" : product ? "sm:mt-12 lg:mt-8" : "sm:mt-6"}`}
             aria-label={ko ? `XGEN 인증 내용 보기: ${items.map((x) => `${x.title} ${x.sub}`).join(", ")}` : `View XGEN certifications: ${items.map((x) => `${x.title}, ${x.sub}`).join("; ")}`}
         >
             {items.map((it, i) => (

@@ -277,7 +277,7 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
     return (
         <section
             data-nav-theme="dark"
-            className="kv-hero why-hero-tall why-hero-cert relative overflow-hidden bg-black text-white"
+            className="kv-hero why-hero-tall relative overflow-hidden bg-black text-white"
         >
             {/* 배경 — 검정 바탕 위 파티클 흐름 (xgen.im 키비주얼) */}
             <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
@@ -318,11 +318,15 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
 
                 {/* AX 진화 4단계 — 파티클 띠의 색 흐름(회색→노랑→보라→시안)과 같은 순서로 순환 */}
                 {/* 물결 띠 — 데모 요청하기 버튼과 4단계 바 사이 정중앙에 XGEN */}
-                <div className="why-in why-d5 relative mt-10 flex min-h-[220px] w-full max-w-5xl flex-1 items-center justify-center sm:min-h-[300px] lg:min-h-[200px]">
+                <div className="why-in why-d5 relative mt-10 flex min-h-[220px] w-full max-w-5xl flex-1 flex-col items-center justify-center sm:min-h-[300px] lg:min-h-[200px]">
                     <div aria-hidden className="why-band pointer-events-none absolute left-1/2 top-1/2 h-[260px] w-screen -translate-x-1/2 -translate-y-1/2 sm:h-[360px] lg:h-[440px]">
                         <video className="h-full w-full object-cover" src="/product/why/hero-td310-aurora.mp4" poster="/product/why/hero-td310-aurora-poster.jpg" autoPlay muted loop playsInline preload="auto" />
                     </div>
                     <p className="why-band-word why-band-in relative select-none text-[64px] font-black leading-none tracking-[-0.03em] sm:text-[88px] lg:text-[112px]">XGEN</p>
+                    {/* 인증 마크 띠 — XGEN 로고 바로 아래, 로고와 한 덩어리로 가운데 정렬해 첫 화면에서 보이게 */}
+                    <div className="relative z-10 mt-5 w-full sm:mt-6">
+                        <HeroCertMarks locale={locale} variant="product" compact />
+                    </div>
                 </div>
 
                 <div className="why-in why-d5 mt-8 grid w-full max-w-4xl grid-cols-4 gap-2">
@@ -342,11 +346,6 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
                             </span>
                         </div>
                     ))}
-                </div>
-
-                {/* 인증 마크 띠 — 로고 옆에 카피(AI-MASTER 국내 최초 · GS 1등급), 메인 인트로와 같은 컴포넌트 */}
-                <div className="why-in why-d5 w-full">
-                    <HeroCertMarks locale={locale} variant="product" />
                 </div>
             </div>
         </section>
