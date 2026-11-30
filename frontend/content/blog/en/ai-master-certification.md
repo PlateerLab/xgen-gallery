@@ -1,7 +1,7 @@
 ---
 title: "XGEN receives AI-MASTER AI trustworthiness certification"
 titleSeo: "XGEN receives AI-MASTER AI trustworthiness certification"
-description: "XGEN, Plateer's enterprise Agentic AI Platform, has received AI-MASTER from the Korea Artificial Intelligence Industry Association in the AI product category. An overview of the assessment, how companies evaluating XGEN can use it, and what the certification covers."
+description: "XGEN, Plateer's enterprise Agentic AI platform, has received AI-MASTER, the AI trustworthiness certification of the Korea Artificial Intelligence Industry Association, in the AI product category. The certification verifies the AI quality management capabilities applied across XGEN's development and operation. This post introduces the key assessment criteria and process, and what the certification means for companies adopting trustworthy AI."
 date: "2026-11-30"
 cover: /blog/ai-master-certification-en.svg
 thumb: /blog/ai-master-certification-en-thumb.svg
