@@ -13,6 +13,10 @@ draft: false
 
 **XGEN**, Plateer's enterprise Agentic AI Platform, has received **AI-MASTER**, a private-sector AI trustworthiness certification administered by the Korea Artificial Intelligence Industry Association (AIIA), in the AI product category. The certificate was issued on 27 November 2026 (certificate no. AIMST-GPO-2026001), and XGEN is the first AI platform in Korea to receive it.
 
+<p><img src="/blog/ai-master-certification-verify.webp" alt="AI-MASTER certification lookup result from the Korea Artificial Intelligence Industry Association, showing category AI-MASTER, type AI developer (ASP), certification code AIMST-GPO-2026001, date of certification 2026.11.27., company Plateer Inc., and product type Governance, Process, Outcome. The page is in Korean." width="408" height="702" style="width:408px" loading="lazy"></p>
+
+*Certification lookup on the official AI-MASTER site (in Korean). You can verify it on the [certification lookup page](https://ai-master.kr/sub03/sub01_view.php?no=126).*
+
 ## Assessment criteria and process
 
 AI-MASTER evaluates 112 items, 104 of them mandatory, based on the EU's seven principles for Trustworthy AI and nine ISO/IEC international standards. Each item is verified through documentation, testing, and data. After technical verification by a testing body, a panel of experts from industry, academia, and research institutes reviews the results before the certification decision is made.

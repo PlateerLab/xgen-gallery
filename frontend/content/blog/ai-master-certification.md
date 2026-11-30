@@ -14,6 +14,10 @@ draft: false
 
 플래티어의 기업형 Agentic AI Platform **XGEN**이 한국인공지능산업협회(AIIA)가 주관하는 민간 AI 신뢰성 인증 **AI-MASTER**를 AI 제품 부문에서 획득했습니다. 인증서는 2026년 11월 27일에 발급되었으며(인증번호 AIMST-GPO-2026001), AI 플랫폼 영역에서 이 인증을 받은 것은 XGEN이 국내 처음입니다.
 
+<p><img src="/blog/ai-master-certification-verify.webp" alt="한국인공지능산업협회 AI-MASTER 인증 조회 결과 화면. 인증분류 AI-MASTER, 인증유형 AI 개발사업자(ASP), 인증코드 AIMST-GPO-2026001, 인증 획득일 2026.11.27., 기업명 (주)플래티어, 제품유형 Governance, Process, Outcome이 표시되어 있다." width="408" height="702" style="width:408px" loading="lazy"></p>
+
+*AI-MASTER 공식 사이트의 인증 조회 화면입니다. [인증 조회 페이지](https://ai-master.kr/sub03/sub01_view.php?no=126)에서 직접 확인하실 수 있습니다.*
+
 ## 평가 기준과 절차
 
 AI-MASTER는 EU의 '신뢰할 수 있는 AI(Trustworthy AI)' 7대 원칙과 ISO/IEC 국제표준 9종을 바탕으로 총 112개 항목(필수 104개)을 평가합니다. 각 항목은 문서·시험·데이터로 검증하며, 시험기관의 기술 검증을 마친 뒤 산학연 전문가 심의를 거쳐 인증 여부가 결정됩니다.
