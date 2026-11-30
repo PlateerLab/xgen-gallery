@@ -283,7 +283,7 @@ const COPY: Record<Locale, AboutCopy> = {
         milestones: {
             title: "걸어온 길",
             items: [
-                { when: "2026.11", what: "XGEN V1.0, AI 신뢰성 인증 AI-MASTER 획득" },
+                { when: "2026.11", what: "XGEN, AI 신뢰성 인증 AI-MASTER 획득" },
                 { when: "2026.07", what: "XGEN, GS(Good Software) 인증 1등급 획득" },
                 { when: "2026.06", what: "AI 신뢰성 인증 AI-MASTER 인증 시험 착수" },
                 {
@@ -475,7 +475,7 @@ const COPY: Record<Locale, AboutCopy> = {
             items: [
                 {
                     when: "2026.11",
-                    what: "XGEN V1.0 awarded AI-MASTER AI reliability certification",
+                    what: "XGEN awarded AI-MASTER AI reliability certification",
                 },
                 {
                     when: "2026.07",
