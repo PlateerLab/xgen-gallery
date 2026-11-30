@@ -201,8 +201,8 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
 
     const proof = [
         { value: ko ? "1,086개사" : "1,086", label: ko ? "플래티어와 함께하는 고객사" : "Companies working with Plateer", sub: ko ? "플래티어 전체 고객 기준" : "Across Plateer" },
-        { value: "AI-MASTER", label: ko ? "AI 신뢰성 인증 (XGEN)" : "AI reliability certification (XGEN)", sub: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea in the AI platform category", logo: { src: "/cert/ai-master-badge.webp", w: 254, h: 144, alt: ko ? "AI-MASTER 인증 마크" : "AI-MASTER certification mark", plate: false } },
-        { value: ko ? "GS 1등급" : "GS Grade 1", label: ko ? "국가 공인 품질인증 (XGEN)" : "Certified quality (XGEN)", sub: `${ko ? "인증번호" : "No."} ${XGEN_GS_CERTIFICATION.no}`, logo: { src: "/gs-seal.png", w: 394, h: 264, alt: ko ? "GS 인증 마크" : "GS certification mark", plate: true } },
+        { value: "AI-MASTER", label: ko ? "AI 신뢰성 인증 (XGEN)" : "AI reliability certification (XGEN)", sub: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea in the AI platform category" },
+        { value: ko ? "GS 1등급" : "GS Grade 1", label: ko ? "국가 공인 품질인증 (XGEN)" : "Certified quality (XGEN)", sub: `${ko ? "인증번호" : "No."} ${XGEN_GS_CERTIFICATION.no}` },
         { value: "On-prem", label: ko ? "온프레미스·망분리 구성" : "On-prem & air-gapped", sub: ko ? "고객사 인프라 안에서 운영" : "Runs in your infrastructure" },
     ];
 
@@ -566,35 +566,20 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
                 )}
                 <div className={`${PAD} pb-12 lg:pb-14 ${hero ? "pt-12" : "pt-8"}`}>
                     <dl className="grid grid-cols-2 gap-y-6 border-t border-white/10 pt-7 md:grid-cols-4">
-                        {/* 칸마다 라벨·값·설명 3줄을 subgrid로 묶어, 영문 라벨이 두 줄로 넘어가도 같은 줄의 값(숫자·마크)이 한 높이에 선다. */}
                         {proof.map((x, i) => (
-                            <Rise key={x.label} delay={i * 90} className="row-span-3 grid grid-rows-subgrid gap-y-0 border-l border-white/20 pl-4 sm:pl-5">
-                                <dt className="self-end text-[13px] text-white/65">{x.label}</dt>
-                                {/* 인증 칸은 값 오른쪽에 마크를 붙인다. 마크 높이를 값 줄 높이(32px) 안에 두어 네 칸의 높이·기준선이 그대로 맞는다. */}
-                                <dd className={`mt-1 flex h-8 min-w-0 items-center gap-1.5 text-[18px] font-semibold leading-8 tracking-tight min-[400px]:text-[19px] lg:gap-2.5 lg:text-[24px] ${x.value === "AI-MASTER" ? "text-[#5fd0ff]" : "text-white"}`}>
-                                    <span className="whitespace-nowrap">
-                                        {i === 0 ? (
-                                            <>
-                                                <Num value={1086} />
-                                                {ko ? "개사" : ""}
-                                            </>
-                                        ) : (
-                                            x.value
-                                        )}
-                                    </span>
-                                    {"logo" in x && x.logo ? (
-                                        x.logo.plate ? (
-                                            <span className="flex h-6 flex-none items-center rounded-[4px] bg-white px-[3px] lg:h-8 lg:rounded-[5px] lg:px-1">
-                                                {/* eslint-disable-next-line @next/next/no-img-element */}
-                                                <img src={x.logo.src} alt={x.logo.alt} width={x.logo.w} height={x.logo.h} className="h-[18px] w-auto lg:h-6" />
-                                            </span>
-                                        ) : (
-                                            // eslint-disable-next-line @next/next/no-img-element
-                                            <img src={x.logo.src} alt={x.logo.alt} width={x.logo.w} height={x.logo.h} className="h-6 w-auto flex-none lg:h-8" />
-                                        )
-                                    ) : null}
+                            <Rise key={x.label} delay={i * 90} className="border-l border-white/20 pl-5">
+                                <dt className="text-[13px] text-white/65">{x.label}</dt>
+                                <dd className={`mt-1 text-[24px] font-semibold tracking-tight ${x.value === "AI-MASTER" ? "text-[#5fd0ff]" : "text-white"}`}>
+                                    {i === 0 ? (
+                                        <>
+                                            <Num value={1086} />
+                                            {ko ? "개사" : ""}
+                                        </>
+                                    ) : (
+                                        x.value
+                                    )}
                                 </dd>
-                                <dd className="self-start text-[12.5px] text-white/45">{x.sub}</dd>
+                                <dd className="text-[12.5px] text-white/45">{x.sub}</dd>
                             </Rise>
                         ))}
                     </dl>
