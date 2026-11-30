@@ -9,6 +9,7 @@ import { localeHref } from "@/lib/locale-path";
  * 작은 흰 판 위에 올려 어두운 히어로에서도 읽히게 한다. 띠 전체가 인증 상세로 가는 링크다.
  * 배경판 없이 키 비주얼 위에 바로 올린다. 글자는 옅은 그림자로 밝은 영상 구간에서도 읽히게 하고,
  * hover 때는 화살표만 오른쪽으로 움직인다.
+ * 제품 페이지(variant="product")는 밝은 보라 영상 위라 로고가 묻혀서, 테두리 없는 어두운 반투명 판(블러)을 깐다.
  */
 export function HeroCertMarks({ locale, variant = "home", compact = false }: { locale: Locale; variant?: "home" | "product"; compact?: boolean }) {
     const ko = locale === "ko";
@@ -43,7 +44,7 @@ export function HeroCertMarks({ locale, variant = "home", compact = false }: { l
     return (
         <Link
             href={localeHref(locale, "/product/xgen/security#certification")}
-            className={`group relative z-10 mx-auto ${compact ? "mt-0" : product ? "mt-10" : "mt-4"} flex w-fit max-w-full items-center gap-3 py-1 [text-shadow:0_1px_8px_rgba(3,7,18,0.55)] sm:gap-6 ${compact ? "" : product ? "sm:mt-12 lg:mt-8" : "sm:mt-6"}`}
+            className={`group relative z-10 mx-auto ${compact ? "mt-0" : product ? "mt-10" : "mt-4"} flex w-fit max-w-full items-center gap-3 ${product ? "rounded-2xl bg-[#070b1a]/60 px-3 py-2.5 shadow-[0_12px_40px_-12px_rgba(3,7,18,0.7)] backdrop-blur-md sm:px-5 sm:py-3" : "py-1 [text-shadow:0_1px_8px_rgba(3,7,18,0.55)]"} sm:gap-6 ${compact ? "" : product ? "sm:mt-12 lg:mt-8" : "sm:mt-6"}`}
             aria-label={ko ? `XGEN 인증 내용 보기: ${items.map((x) => `${x.title} ${x.sub}`).join(", ")}` : `View XGEN certifications: ${items.map((x) => `${x.title}, ${x.sub}`).join("; ")}`}
         >
             {items.map((it, i) => (
