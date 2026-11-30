@@ -2,7 +2,7 @@ import Link from "next/link";
 import { MilestoneRoadmap } from "@/components/milestone-roadmap";
 import { AboutHeroVisual } from "@/components/about-hero-visual";
 import { PATENTS } from "@/lib/patents";
-import { CERTIFICATIONS } from "@/lib/certifications";
+import { CERTIFICATIONS, GS_CERTIFICATIONS } from "@/lib/certifications";
 import { CustomerStrip, CUSTOMER_COUNT } from "@/components/customer-strip";
 import { INDUSTRIES, PRODUCTS } from "@/lib/customers";
 import { IndustryIcon } from "@/components/industry-icon";
@@ -199,8 +199,8 @@ const COPY: Record<Locale, AboutCopy> = {
                     title: "검증된 품질",
                     desc: "GS 인증 1등급과 AI 신뢰성 인증을 통해 Enterprise AI 플랫폼의 품질을 객관적으로 검증받고 있습니다.",
                     tags: [
-                        `GS 인증 1등급 ${CERTIFICATIONS.length}건`,
-                        "AI-MASTER 진행 중",
+                        `GS 인증 1등급 ${GS_CERTIFICATIONS.length}건`,
+                        "AI-MASTER 인증",
                     ],
                     href: "/product/xgen/security#certification",
                 },
@@ -238,7 +238,7 @@ const COPY: Record<Locale, AboutCopy> = {
                 {
                     value: `${PATENTS.length + CERTIFICATIONS.length}`,
                     label: "등록 특허 및 인증",
-                    note: `특허 ${PATENTS.length}건 · GS 인증 1등급 ${CERTIFICATIONS.length}건`,
+                    note: `특허 ${PATENTS.length}건 · GS 인증 1등급 ${GS_CERTIFICATIONS.length}건 · AI-MASTER ${CERTIFICATIONS.length - GS_CERTIFICATIONS.length}건`,
                 },
                 { value: `${TOOLS.length}`, label: "공개 라이브러리", note: "설치·브라우저 체험 제공" },
                 { value: `${PUBLICATIONS.length}`, label: "논문·저서", note: "학회·저널 게재와 감수 도서" },
@@ -270,10 +270,10 @@ const COPY: Record<Locale, AboutCopy> = {
             restTitle: "그 밖의 등록 특허",
         },
         certs: {
-            title: "국내 품질인증 획득 내용",
-            lead: "체계적인 품질 관리와 지속적인 고도화를 바탕으로 소프트웨어품질인증(GS) 1등급을 세 차례 획득했습니다. 공인 시험기관이 국제표준에 따라 시험한 결과입니다.",
+            title: "국내 인증 획득 내용",
+            lead: "소프트웨어품질인증(GS) 1등급을 세 차례 획득했고, 2026년 11월 XGEN V1.0이 AI 신뢰성 인증 AI-MASTER를 받았습니다. GS는 공인 시험기관이 국제표준에 따라 시험한 결과이고, AI-MASTER는 한국인공지능산업협회가 신뢰성·윤리성·강건성을 기준으로 인증한 결과입니다.",
             cols: { agency: "인증기관", date: "인증일" },
-            certAlt: "공인 시험기관이 발급한 소프트웨어품질인증서",
+            certAlt: "인증기관이 발급한 인증서",
         },
         /**
          * 이정표 — 커머스 플랫폼에서 Enterprise AI 플랫폼으로 넘어온 변곡점만 남긴다.
@@ -283,6 +283,7 @@ const COPY: Record<Locale, AboutCopy> = {
         milestones: {
             title: "걸어온 길",
             items: [
+                { when: "2026.11", what: "XGEN V1.0, AI 신뢰성 인증 AI-MASTER 획득" },
                 { when: "2026.07", what: "XGEN, GS(Good Software) 인증 1등급 획득" },
                 { when: "2026.06", what: "AI 신뢰성 인증 AI-MASTER 인증 시험 착수" },
                 {
@@ -397,8 +398,8 @@ const COPY: Record<Locale, AboutCopy> = {
                     title: "Verified quality",
                     desc: "Grade 1 GS certification and AI reliability certification put the platform's quality through independent, accredited testing.",
                     tags: [
-                        `${CERTIFICATIONS.length} Grade 1 GS certifications`,
-                        "AI-MASTER in testing",
+                        `${GS_CERTIFICATIONS.length} Grade 1 GS certifications`,
+                        "AI-MASTER certified",
                     ],
                     href: "/product/xgen/security#certification",
                 },
@@ -432,7 +433,7 @@ const COPY: Record<Locale, AboutCopy> = {
                 {
                     value: `${PATENTS.length + CERTIFICATIONS.length}`,
                     label: "Patents and certifications",
-                    note: `${PATENTS.length} patents · ${CERTIFICATIONS.length} Grade 1 GS certifications`,
+                    note: `${PATENTS.length} patents · ${GS_CERTIFICATIONS.length} Grade 1 GS certifications · ${CERTIFICATIONS.length - GS_CERTIFICATIONS.length} AI-MASTER`,
                 },
                 { value: `${TOOLS.length}`, label: "Public libraries", note: "Installable, with in-browser demos" },
                 { value: `${PUBLICATIONS.length}`, label: "Papers and books", note: "Journals, conferences, and edited volumes" },
@@ -464,14 +465,18 @@ const COPY: Record<Locale, AboutCopy> = {
             restTitle: "Other registered patents",
         },
         certs: {
-            title: "Software quality certifications",
-            lead: "Systematic quality management and continuous improvement have earned Grade 1 GS software quality certification three times — tested by accredited labs against international standards.",
+            title: "Certifications in Korea",
+            lead: "We have earned Grade 1 GS software quality certification three times, and in November 2026 XGEN V1.0 received AI-MASTER, an AI reliability certification. GS results come from accredited labs testing against international standards; AI-MASTER is certified by the Korea Artificial Intelligence Industry Association on reliability, ethics, and robustness.",
             cols: { agency: "Certified by", date: "Certified on" },
-            certAlt: "Certificate of software quality issued by an accredited testing laboratory",
+            certAlt: "Certificate issued by the certifying body",
         },
         milestones: {
             title: "Our journey",
             items: [
+                {
+                    when: "2026.11",
+                    what: "XGEN V1.0 awarded AI-MASTER AI reliability certification",
+                },
                 {
                     when: "2026.07",
                     what: "XGEN awarded Grade 1 GS (Good Software) certification",
@@ -1044,7 +1049,7 @@ export function AboutPageContent({ locale }: { locale: Locale }) {
                             </p>
                         </div>
 
-                        {/* 4.2 국내 품질인증 획득 내용 */}
+                        {/* 4.2 국내 인증 획득 내용 — GS + AI-MASTER */}
                         <div className="mt-6 rounded-2xl border border-[var(--color-line)] bg-white/75 p-7 backdrop-blur-sm">
                             <h3 className="text-[17px] font-bold tracking-tight text-[var(--color-ink)]">
                                 {t.certs.title}
@@ -1053,13 +1058,13 @@ export function AboutPageContent({ locale }: { locale: Locale }) {
                                 {t.certs.lead}
                             </p>
 
-                            <ul className="mt-7 grid gap-4 md:grid-cols-3">
+                            <ul className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                                 {CERTIFICATIONS.map((c) => (
                                     <li
                                         key={c.no}
                                         className="flex flex-col rounded-xl border border-[var(--color-line)] bg-white p-5"
                                     >
-                                        <div className="flex items-center gap-2">
+                                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 lg:max-xl:min-h-[44px] lg:max-xl:content-start">
                                             <span className="rounded-full bg-[#2f7bff] px-2.5 py-0.5 text-[11px] font-bold text-white">
                                                 {en ? c.gradeEn : c.grade}
                                             </span>
@@ -1068,24 +1073,12 @@ export function AboutPageContent({ locale }: { locale: Locale }) {
                                             </span>
                                         </div>
                                         {/*
-                                          제목과 설명의 높이를 고정한다. flex-1 로 두면
-                                          글자 수에 따라 설명이 늘어나 카드마다 이미지가
-                                          다른 줄에서 시작한다 — 세 장을 나란히 놓는
-                                          자리라 시작 위치가 어긋나면 크기까지 달라
-                                          보인다.
-                                        */}
-                                        <h4 className="mt-3 min-h-[44px] text-[15px] font-bold leading-snug text-[var(--color-ink)]">
-                                            {en ? c.nameEn : c.name}
-                                        </h4>
-                                        <p className="mt-2.5 min-h-[84px] text-[13px] leading-relaxed text-[var(--color-ink-muted)]">
-                                            {en ? c.descEn : c.desc}
-                                        </p>
-
-                                        {/*
-                                          이미지는 760x900 공통 캔버스로 미리 맞춰뒀다
-                                          (여백 제거 후 문서 높이를 900 으로 통일).
-                                          그래서 여기서는 w-full 만 주면 세 장이 같은
-                                          크기로 놓인다.
+                                          인증서 이미지를 배지 바로 아래에 둔다. 네 장을
+                                          나란히 놓으면 제목·설명 길이가 카드마다 달라
+                                          (한·영 차이도 크다) 이미지를 아래에 두면 시작
+                                          줄이 어긋난다. 배지 줄은 높이가 같으니 위로
+                                          올리면 이미지가 항상 같은 줄에서 시작한다.
+                                          이미지는 760x900 공통 캔버스로 미리 맞춰뒀다.
                                         */}
                                         <img
                                             src={c.cert}
@@ -1093,6 +1086,13 @@ export function AboutPageContent({ locale }: { locale: Locale }) {
                                             loading="lazy"
                                             className="mt-4 w-full rounded-lg border border-[var(--color-line)] bg-white"
                                         />
+
+                                        <h4 className="mt-4 text-[15px] font-bold leading-snug text-[var(--color-ink)]">
+                                            {en ? c.nameEn : c.name}
+                                        </h4>
+                                        <p className="mt-2 flex-1 text-[13px] leading-relaxed text-[var(--color-ink-muted)]">
+                                            {en ? c.descEn : c.desc}
+                                        </p>
 
                                         <dl className="mt-4 space-y-1 border-t border-[var(--color-line)] pt-3 text-[12px] text-[var(--color-ink-muted)]">
                                             <div className="flex gap-2">

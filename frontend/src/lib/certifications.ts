@@ -1,16 +1,20 @@
 /**
- * 국내 소프트웨어 품질인증(GS) 획득 현황. About의 4.2 섹션이 이 파일을 참조한다.
+ * 국내 인증 획득 현황 — 소프트웨어 품질인증(GS)과 AI 신뢰성 인증(AI-MASTER).
+ * About의 4.2 섹션이 이 파일을 참조한다. 종류는 kind 로 나눈다 — 화면의
+ * "GS 인증 1등급 N건" 같은 집계는 GS_CERTIFICATIONS 로 센다.
  *
  * 인증번호·등급·인증기관·인증연월일은 인증서 원본의 사실 정보라 표기를 그대로 옮긴다.
  * GS 인증은 공공 조달 자격·입찰 가점과 직결되므로 임의로 요약하지 않는다.
  */
 export interface Certification {
+    /** gs = 소프트웨어 품질인증(GS), ai = AI 신뢰성 인증(AI-MASTER) */
+    kind: "gs" | "ai";
     /** 인증서에 적힌 소프트웨어 명칭 */
     name: string;
     nameEn: string;
     /** 인증번호 */
     no: string;
-    /** 등급 — 현재 전부 1등급이지만 값으로 둔다(등급이 다른 인증이 생길 수 있다) */
+    /** 등급(GS) 또는 인증 유형(AI-MASTER) — 카드 배지에 그대로 쓴다 */
     grade: string;
     gradeEn: string;
     /** 인증기관 */
@@ -31,6 +35,25 @@ export interface Certification {
 /** 인증일 최신순. */
 export const CERTIFICATIONS: Certification[] = [
     {
+        /* 인증서 원본(2026.11.27 발급) 기재 사항을 그대로 옮긴다. 인증 대상 표기는 「XGEN V1.0」. */
+        kind: "ai",
+        name: "XGEN V1.0",
+        nameEn: "XGEN V1.0",
+        no: "AIMST-GPO-2026001",
+        grade: "AI-MASTER",
+        gradeEn: "AI-MASTER",
+        agency: "한국인공지능산업협회",
+        agencyEn: "Korea Artificial Intelligence Industry Association",
+        date: "2026.11.27",
+        desc: "「AI-MASTER 인증 기준」에 따라 Trustworthy AI 원칙, 국제표준 권고사항, 국가 AI 윤리기준에 비추어 신뢰성·윤리성·강건성 측면에서 적합하다고 인증받았습니다.",
+        descEn:
+            "Certified under the AI-MASTER Certification Criteria as compliant in reliability, ethics, and robustness, assessed against Trustworthy AI principles, international standard recommendations, and the National AI Ethics Guidelines.",
+        cert: "/cert/ai-master-aimst-gpo-2026001.webp",
+        note: "AI 신뢰성 인증",
+        noteEn: "AI reliability certification",
+    },
+    {
+        kind: "gs",
         name: "XGEN",
         nameEn: "XGEN",
         no: "26-0296",
@@ -45,6 +68,7 @@ export const CERTIFICATIONS: Certification[] = [
         cert: "/cert/gs-26-0296.webp",
     },
     {
+        kind: "gs",
         name: "X2BEE V1.1",
         nameEn: "X2BEE V1.1",
         no: "23-0001",
@@ -61,6 +85,7 @@ export const CERTIFICATIONS: Certification[] = [
         noteEn: "Certified category: commerce operations support software",
     },
     {
+        kind: "gs",
         name: "전자상거래 고객 행동 실시간 분석을 통한 BI 알람 v1.0",
         nameEn: "Real-time BI Alarm for EC customer behavior data analysis v1.0",
         no: "16-0487",
@@ -78,5 +103,11 @@ export const CERTIFICATIONS: Certification[] = [
     },
 ];
 
+/** GS 인증만 — "GS 인증 1등급 N건" 집계용. */
+export const GS_CERTIFICATIONS = CERTIFICATIONS.filter((cert) => cert.kind === "gs");
+
 /** 홈과 제품 페이지에서도 동일한 XGEN 인증 정보를 사용한다. */
-export const XGEN_GS_CERTIFICATION = CERTIFICATIONS.find((cert) => cert.name === "XGEN")!;
+export const XGEN_GS_CERTIFICATION = GS_CERTIFICATIONS.find((cert) => cert.name === "XGEN")!;
+
+/** XGEN AI-MASTER 인증 */
+export const XGEN_AI_MASTER_CERTIFICATION = CERTIFICATIONS.find((cert) => cert.kind === "ai")!;

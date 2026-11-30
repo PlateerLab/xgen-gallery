@@ -8,6 +8,9 @@
  *
  * 가로 스크롤도 두지 않는다. 곡선과 좌표를 모두 비율로 잡아 컨테이너 폭에 맞춰
  * 늘어나고, 라벨 폭만 화면에 따라 줄여 서로 겹치지 않게 한다.
+ *
+ * 640px 미만에서는 곡선 대신 세로 목록으로 보여준다. 이정표가 8개를 넘으면 좁은
+ * 화면에서 같은 쪽 라벨끼리 간격이 라벨 폭보다 좁아져 겹친다(390px 기준 실측).
  */
 
 /** 좌표계. 실제 렌더 크기와 무관하게 이 안에서 위치를 계산한다. */
@@ -58,7 +61,27 @@ export function MilestoneRoadmap({
 
     return (
         <div className="mt-4">
-            <div className="relative h-[300px] sm:h-[360px] md:h-[400px]">
+            {/* 좁은 화면 — 최신이 위로 오도록 세로로 쌓는다 */}
+            <ol className="mt-5 space-y-4 border-l-2 border-[#bcd0f5] pl-5 sm:hidden">
+                {[...items].reverse().map((m, i) => (
+                    <li key={m.when} className="relative">
+                        <span
+                            aria-hidden
+                            className={`absolute -left-[27px] top-[3px] h-3 w-3 rounded-full border-2 border-white ${
+                                i === 0 ? "bg-[#1f4fa8]" : "bg-[#2461d8]"
+                            }`}
+                        />
+                        <span className="font-mono text-[12px] font-bold text-[#2461d8]">
+                            {m.when}
+                        </span>
+                        <p className="mt-0.5 text-[13px] leading-relaxed text-[var(--color-ink-muted)]">
+                            {m.what}
+                        </p>
+                    </li>
+                ))}
+            </ol>
+
+            <div className="relative hidden h-[300px] sm:block sm:h-[360px] md:h-[400px]">
                 <svg
                     aria-hidden
                     className="absolute inset-0 h-full w-full"
