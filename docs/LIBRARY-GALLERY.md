@@ -70,6 +70,11 @@ EOF
 이름만 같을 수 있다 — `private: true` 인지, 레지스트리 항목의 `repository` 가 그 저장소인지 함께 본다
 (2026-11-16: `xgen-side` 의 `agent-browser` 는 npm 에서 `vercel-labs/agent-browser` 였다).
 
+모노레포는 루트 선언만 보고 판정하지 않는다. 루트 `package.json` 이 `private: true` 인 workspace
+저장소는 배포 단위가 `packages/*` 아래에 따로 있으므로, 각 workspace 패키지의 이름으로 1·2번을 다시 본다.
+하나라도 레지스트리에서 조회되면 그 패키지가 후보다(2026-11-30: `xgen-aegis` 는 루트가 `private`,
+`@xgen-aegis/core`·`scan`·`react` 와 `server/` 의 `xgen-aegis-server` 는 선언만 있고 npm·PyPI 모두 404 라 보류).
+
 ### 이미 실린 항목도 매주 다시 조회한다
 
 판별은 등록 때 한 번으로 끝나지 않는다. 레지스트리에서 내려가거나, 포크·개명으로 `install` 의
@@ -86,10 +91,32 @@ cd frontend && grep -oE 'install: "[^"]+"' src/lib/tools.ts | sed -E 's/install:
 404 가 나면 그 자리에서 빼지 말고 보고에 올린다. 공개 페이지에서 라이브러리를 내리는 일이라
 레지스트리 재배포로 풀지, 갤러리에서 뺄지는 사람이 정한다.
 
+레지스트리 200 은 «최신판이 설치된다»는 뜻이 아니다. 최신판이 레지스트리에 없는 패키지에 의존하면
+리졸버가 오류 없이 옛 판으로 물러서고, 카드의 `install` 명령은 그 옛 판을 깐다. pip 항목은 해석만 해서
+최신판과 비교한다(설치하지 않는다).
+
+```bash
+cd frontend && grep -oE 'install: "pip install [^"]+"' src/lib/tools.ts | sed -E 's/.*pip install //;s/"$//' |
+  while read -r p; do echo "$p" > /tmp/one.txt
+    latest=$(curl -s "https://pypi.org/pypi/$p/json" | python3 -c 'import json,sys;print(json.load(sys.stdin)["info"]["version"])' 2>/dev/null) || continue
+    # </dev/null 필수 — 없으면 uv 가 반복문의 표준입력을 먹어 첫 항목 뒤로 끊긴다
+    uv pip compile /tmp/one.txt --python-version 3.12 --no-header -q -o /tmp/res.txt </dev/null 2>/dev/null
+    got=$(grep -iE "^$(echo "$p" | tr '_.' '--')==" /tmp/res.txt 2>/dev/null | cut -d= -f3); rm -f /tmp/res.txt
+    printf '%-22s latest=%-8s resolved=%s\n' "$p" "$latest" "${got:-FAIL}"; done
+```
+
+2026-11-30 점검에서 `xgen-doc2chunk` 는 최신 0.5.1 대신 0.3.71 로 풀렸다. 0.4.0(2026-09-21)부터 모든 판이
+PyPI 에 없는 `xgen-pdf` 를 정확 고정으로 요구하기 때문이다. `backend/requirements.txt` 의 데모 백엔드도
+같은 옛 판을 받는다. 이것도 빼지 말고 보고에 올린다 — `xgen-pdf` 를 배포할지 의존을 풀지는 사람이 정한다.
+
 레지스트리만 보지 말고 카드의 저장소 링크도 같은 주에 다시 두들긴다(아래 「저장소가 조직 밖에 있으면」의
 링크 점검). 저장소가 비공개로 돌거나 지워지면 레지스트리와 함께 조용히 죽는다 — 2026-11-23 점검에서
 `Knowtology` 는 `PlateerLab/Knowtology` 저장소와 PyPI `knowtology` 가 모두 404 였고 GitHub 검색에도
 공개 사본이 없었다. 이것도 빼지 말고 보고에 올린다.
+
+레지스트리가 살아 있어도 저장소만 죽을 수 있다. 2026-11-30 점검에서 `Ontlas` 는 PyPI `ontlas` 0.31.0 이
+200 이었지만, 그 메타데이터가 가리키는 `PlateerLab/ontlas` 는 404 였다(조직 목록에서도 빠짐). 레지스트리
+재조회만으로는 통과하므로, 링크 점검을 빼먹으면 놓친다.
 
 ## 항목만 추가하면 자동으로 생기는 것
 
