@@ -23,6 +23,7 @@ const T: Record<
         amAlt: string;
         amBody: string;
         amFacts: string[];
+        /** 인증서 보기 — GS·AI-MASTER 카드 공통 */
         amCertLink: string;
         amPostLink: string;
         dateLabel: string;
@@ -171,6 +172,18 @@ export function CertificationQuality({
                         </span>
                     ))}
                 </div>
+
+                {/* GS 인증서 원본 — AI-MASTER 카드와 같은 링크 형식 */}
+                <a
+                    href={XGEN_GS_CERTIFICATION.cert}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group mt-5 inline-flex w-fit items-center gap-2 text-[14px] font-semibold text-[#2461d8] hover:underline"
+                >
+                    <FileText className="h-4 w-4" />
+                    {t.amCertLink}
+                    <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                </a>
 
                 {gsPosts.length > 0 && (
                     <div className="mt-auto border-t border-[#dfeaff] pt-5">
