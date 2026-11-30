@@ -17,13 +17,15 @@ draft: false
 
 *The certified company list (left) and the QR code lookup result (right) on the official AI-MASTER site (in Korean). You can verify it on the [certification lookup page](https://ai-master.kr/sub03/sub01.php).*
 
-## Assessment criteria and process
+## Assessment criteria and certification process
 
-AI-MASTER evaluates 112 items, 104 of them mandatory, based on the EU's seven principles for Trustworthy AI and nine ISO/IEC international standards. Each item is verified through documentation, testing, and data. After technical verification by a testing body, a panel of experts from industry, academia, and research institutes reviews the results before the certification decision is made.
+AI-MASTER evaluates a total of 112 items, 104 of them mandatory, based on the EU's seven principles for Trustworthy AI and nine ISO/IEC international standards. Each item is verified through documentation, testing, and data, and the final certification decision is made after technical verification by a testing body and review by a panel of experts from industry, academia, and research institutes.
 
-Where the GS Grade 1 certification XGEN received in July confirms that the software works as intended, AI-MASTER assesses **whether the governance, processes, and systems of the organization that develops and operates the AI actually work in practice**. Having policies in place is not sufficient; applicants must also submit records showing that those policies are followed in day-to-day development and operation.
+Where the GS Grade 1 certification XGEN received in July verifies the functionality and quality of the software, AI-MASTER is **a comprehensive assessment of whether the governance, processes, and systems of the organization that develops and operates the AI actually work as they should**. Establishing the relevant policies and procedures is not enough; applicants must also demonstrate that they are followed in actual development and operation.
 
-Over roughly six months after applying in April, Plateer mapped each assessment item against its internal policies, procedures, and systems, and introduced new rules and procedures where gaps were found. Through this work, Plateer established an AI quality management system covering XGEN's development and operation, structured as manual → procedures → work instructions.
+Over roughly six months after applying for certification in April, Plateer closely reviewed the assessment criteria against its internal policies, work procedures, and operating systems, and addressed the gaps it found.
+
+Through this work, Plateer systematized the manuals, procedures, and work instructions that apply across XGEN's entire lifecycle, from development to operation, and further strengthened its AI quality management system.
 
 ## How companies evaluating XGEN can use it
 
