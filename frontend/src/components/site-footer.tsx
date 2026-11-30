@@ -11,6 +11,7 @@ import { useI18n } from "@/components/i18n-provider";
 import { NAV_GROUPS, ABOUT_GROUP, sectionHref } from "@/lib/nav";
 import { stripLocale } from "@/lib/locale-path";
 import { AI_POLICY_HREF } from "@/lib/ai-policy-link";
+import { FamilySite } from "@/components/family-site";
 
 export function SiteFooter({ hideCta = false }: { hideCta?: boolean } = {}) {
     const { locale, t } = useI18n();
@@ -256,6 +257,10 @@ export function SiteFooter({ hideCta = false }: { hideCta?: boolean } = {}) {
                         <p className="line-clamp-4 max-w-xs text-[14px] leading-relaxed text-[var(--color-ink-subtle)]">
                             {t.footer.blurb}
                         </p>
+                        {/* FAMILY SITE — x2bee.com 푸터와 같은 패밀리 사이트 선택 메뉴 */}
+                        <div className="mt-3">
+                            <FamilySite />
+                        </div>
                     </div>
 
                     {/* Explore — top-level groups + XGEN(현재 6개), 좌우 3 + 3으로 나눈다.
