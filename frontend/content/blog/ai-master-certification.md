@@ -1,0 +1,36 @@
+---
+title: "XGEN, AI 신뢰성 인증 AI-MASTER 획득"
+titleEn: "XGEN receives AI-MASTER AI trustworthiness certification"
+description: "플래티어의 기업형 Agentic AI Platform XGEN이 한국인공지능산업협회의 AI 신뢰성 인증 AI-MASTER를 AI 제품 부문에서 획득했습니다. 평가 기준과 절차, 도입을 검토하는 기업이 활용할 수 있는 부분, 인증 범위를 정리했습니다."
+descriptionEn: "XGEN, Plateer's enterprise Agentic AI Platform, has received AI-MASTER, the AI trustworthiness certification of the Korea Artificial Intelligence Industry Association, in the AI product category. An overview of the assessment, how companies evaluating XGEN can use it, and what the certification covers."
+date: "2026-11-30"
+cover: /blog/ai-master-certification.svg
+thumb: /blog/ai-master-certification-thumb.svg
+author: "Plateer AI Labs"
+category: "제품 소식"
+tags: ["AI-MASTER", "AI 신뢰성", "AI 거버넌스", "XGEN", "Enterprise AI"]
+draft: false
+---
+
+플래티어의 기업형 Agentic AI Platform **XGEN**이 한국인공지능산업협회(AIIA)가 주관하는 민간 AI 신뢰성 인증 **AI-MASTER**를 AI 제품 부문에서 획득했습니다. 인증서는 2026년 11월 27일에 발급되었으며(인증번호 AIMST-GPO-2026001), AI 플랫폼 영역에서 이 인증을 받은 것은 XGEN이 국내 처음입니다.
+
+## 평가 기준과 절차
+
+AI-MASTER는 EU의 '신뢰할 수 있는 AI(Trustworthy AI)' 7대 원칙과 ISO/IEC 국제표준 9종을 바탕으로 총 112개 항목(필수 104개)을 평가합니다. 각 항목은 문서·시험·데이터로 검증하며, 시험기관의 기술 검증을 마친 뒤 산학연 전문가 심의를 거쳐 인증 여부가 결정됩니다.
+
+지난 7월 획득한 GS 인증 1등급이 소프트웨어가 의도대로 동작하는지를 확인하는 인증이라면, AI-MASTER는 **AI를 개발·운영하는 조직의 거버넌스·프로세스·시스템이 실제로 작동하는지**를 평가합니다. 규정을 갖추었는지뿐 아니라, 개발·운영 현장에서 그 규정을 지키고 있음을 보여 주는 기록까지 제출해야 합니다.
+
+플래티어는 4월 심사를 신청한 뒤 약 6개월에 걸쳐 평가 항목을 사내 규정·절차·시스템과 하나씩 대조했고, 미비한 부분은 규정과 절차를 새로 마련해 보완했습니다. 이 과정을 거쳐 XGEN의 개발·운영 전반에 '매뉴얼 → 절차서 → 지침서'로 이어지는 AI 품질관리 체계를 정비했습니다.
+
+## 도입을 검토하는 기업이 활용할 수 있는 부분
+
+- **보안·리스크 사전 심사**: 금융사와 대기업은 AI 솔루션을 도입하기 전에 정보보안·리스크 부서의 심사를 거칩니다. 이때 요구되는 AI 윤리·품질관리 증빙 가운데 일부를 인증서로 제출할 수 있습니다. 인증서로 갈음할 수 있는 범위는 기관별 심사 기준에 따라 다릅니다.
+- **공급사 평가 기준 마련**: AI 솔루션 공급사의 윤리·품질관리 체계는 공급사의 자체 설명만으로는 비교하기 어렵습니다. 제3자 인증 보유 여부를 평가 항목에 넣으면 여러 공급사를 같은 기준으로 비교할 수 있습니다.
+- **도입 근거 문서화**: AI 솔루션을 선정한 이유를 내부 보고나 감사에서 설명해야 할 때, 외부 기관의 심사 결과를 선정 근거 자료로 함께 남길 수 있습니다.
+- **제품에 내장된 통제 기능**: XGEN은 Agent를 운영하기 전에 위험도를 평가하고 승인 절차를 거치도록 합니다. 운영 중에는 개인정보의 외부 전송을 차단하고 이상 징후를 알리며, 필요하면 Agent를 즉시 중지할 수 있습니다. 고객사는 사내 Agent의 위험 등급과 승인 이력을 직접 관리합니다.
+
+## 인증 범위와 유의 사항
+
+이번 인증의 대상은 XGEN과, 이를 개발·운영하는 플래티어의 품질관리 체계입니다. 고객사 환경에 맞춰 별도로 구성한 Agent·데이터·운영 정책까지 자동으로 인증 범위에 포함되지는 않습니다. 이 부분은 구축 과정에서 고객사의 기준에 맞춰 함께 점검합니다.
+
+플래티어는 인증 획득 이후에도 인증받은 체계를 지속적으로 운영하며, XGEN의 품질과 AI 신뢰성(안전성·통제 가능성·책임 체계)을 관리해 나가겠습니다. 인증 세부 내용은 [XGEN 보안·인증](/product/xgen/security#certification)에서 확인하실 수 있습니다.

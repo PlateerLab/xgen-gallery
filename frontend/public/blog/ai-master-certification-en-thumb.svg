@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="XGEN receives AI-MASTER — AI trustworthiness certification in reliability, ethics and robustness">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1330"/><stop offset="1" stop-color="#1b4fb0"/></linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe0fd"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2f7bff" stop-opacity="0.38"/><stop offset="1" stop-color="#2f7bff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="900" cy="330" r="340" fill="url(#glow)"/>
+  <text x="88" y="196" font-family="Pretendard,'Pretendard Variable','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="26" font-weight="600" fill="#e4eeff" letter-spacing="5">XGEN · AI TRUSTWORTHINESS</text>
+  <rect x="88" y="222" width="56" height="5" rx="2.5" fill="#5fd0ff"/>
+  <text x="84" y="334" font-family="Pretendard,'Pretendard Variable','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="92" font-weight="800" fill="#ffffff" letter-spacing="-1">AI-MASTER</text>
+  <text x="86" y="444" font-family="Pretendard,'Pretendard Variable','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="88" font-weight="800" fill="#e4eeff">Certified</text>
+  <text x="88" y="520" font-family="Pretendard,'Pretendard Variable','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="26" fill="#ffffffb3">112 assessment items · AI product category</text>
+  <circle cx="806" cy="306" r="150" fill="none" stroke="#ffffff3d" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <circle cx="806" cy="306" r="118" fill="#ffffff1f"/>
+  <path d="M806.0 200.0 L890.0 231.5 V305.0 C890.0 359.6 839.6 389.0 806.0 410.0 C772.4 389.0 722.0 359.6 722.0 305.0 V231.5 Z" fill="url(#badge)"/>
+  <path d="M806.0 217.6 L873.2 242.8 V301.6 C873.2 345.3 832.9 368.8 806.0 385.6 C779.1 368.8 738.8 345.3 738.8 301.6 V242.8 Z" fill="none" stroke="#2461d8" stroke-width="4" opacity="0.3"/>
+  <path d="M769.7 300.8 l24.8 26.7 49.6 -57.3" fill="none" stroke="#2461d8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" opacity="0.85">
+    <path d="M890 290 C 950 290 948 212 990 212"/>
+    <path d="M890 306 L 990 306"/>
+    <path d="M890 322 C 950 322 948 400 990 400"/>
+  </g>
+  <rect x="990" y="178" width="170" height="68" rx="18" fill="#ffffff3d" stroke="#ffffff99" stroke-width="2"/>
+  <text x="1075" y="221" text-anchor="middle" font-family="Pretendard,'Pretendard Variable','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="22" font-weight="600" fill="#e4eeff">Reliability</text>
+  <rect x="990" y="272" width="170" height="68" rx="18" fill="#ffffff3d" stroke="#ffffff99" stroke-width="2"/>
+  <text x="1075" y="315" text-anchor="middle" font-family="Pretendard,'Pretendard Variable','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="22" font-weight="600" fill="#e4eeff">Ethics</text>
+  <rect x="990" y="366" width="170" height="68" rx="18" fill="#ffffff3d" stroke="#ffffff99" stroke-width="2"/>
+  <text x="1075" y="409" text-anchor="middle" font-family="Pretendard,'Pretendard Variable','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="22" font-weight="600" fill="#e4eeff">Robustness</text>
+</svg>
