@@ -1002,6 +1002,9 @@ img {
 .why-band-in { opacity: 0; animation: whyWordIn 1.6s cubic-bezier(.2,.7,.2,1) 2.8s forwards; }
 @keyframes whyWordIn { 0% { opacity: 0; transform: scale(0.92); letter-spacing: 0.08em; filter: blur(16px) drop-shadow(0 0 28px rgba(150,120,255,0)); } 100% { opacity: 1; transform: scale(1); letter-spacing: -0.03em; filter: blur(0) drop-shadow(0 0 28px rgba(150,120,255,0.45)) drop-shadow(0 2px 10px rgba(0,0,0,0.6)); } }
 @media (prefers-reduced-motion: reduce) { .why-band-video { display: none; } .why-band-in { opacity: 1; animation: none; } }
+/* 인증 마크 띠 — XGEN 로고(2.8s 시작, 1.6s)가 거의 다 맺힌 뒤 아래에서 떠오른다 */
+.why-cert-in { opacity: 0; animation: whyIn 0.9s cubic-bezier(0.22,1,0.36,1) 3.9s forwards; }
+@media (prefers-reduced-motion: reduce) { .why-cert-in { opacity: 1; animation: none; } }
 
 /* /product/xgen hero: intro aurora colors flow left-to-right along the wave */
 .why-aurora-flow { position: absolute; top: 0; left: 0; height: 100%; width: 200%; pointer-events: none;

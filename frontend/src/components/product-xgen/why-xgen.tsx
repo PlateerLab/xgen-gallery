@@ -323,8 +323,8 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
                         <video className="h-full w-full object-cover" src="/product/why/hero-td310-aurora.mp4" poster="/product/why/hero-td310-aurora-poster.jpg" autoPlay muted loop playsInline preload="auto" />
                     </div>
                     <p className="why-band-word why-band-in relative select-none text-[64px] font-black leading-none tracking-[-0.03em] sm:text-[88px] lg:text-[112px]">XGEN</p>
-                    {/* 인증 마크 띠 — XGEN 로고 바로 아래, 로고와 한 덩어리로 가운데 정렬해 첫 화면에서 보이게 */}
-                    <div className="relative z-10 mt-5 w-full sm:mt-6">
+                    {/* 인증 마크 띠 — XGEN 로고 바로 아래. 로고가 떠오른 뒤(why-cert-in) 이어서 나타난다 */}
+                    <div className="why-cert-in relative z-10 mt-5 w-full sm:mt-6">
                         <HeroCertMarks locale={locale} variant="product" compact />
                     </div>
                 </div>
