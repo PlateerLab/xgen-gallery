@@ -6,12 +6,11 @@ import { useI18n } from "@/components/i18n-provider";
 
 // 푸터 FAMILY SITE 선택 메뉴 — x2bee.com 푸터의 패밀리 사이트와 같은 목록·형태(2026-11).
 // x2bee 목록에서 자기 자신(PLATEER AI LABS)을 빼고 X2BEE 를 넣었다.
-// XGEN 은 x2bee 쪽도 이 사이트의 /product/xgen 을 가리키므로 같은 탭 내부 이동이다.
+// XGEN 은 이 사이트(/product/xgen)가 곧 XGEN 사이트라 자기 자신으로 보고 뺐다.
 // 푸터가 페이지 맨 끝이라 메뉴는 버튼 위로 연다(아래로 열면 문서 끝에서 잘린다).
 const SITES: { label: string; href: string; internal?: boolean }[] = [
     { label: "PLATEER", href: "https://www.plateer.com/ko" },
     { label: "X2BEE", href: "https://www.x2bee.com/" },
-    { label: "XGEN", href: "/product/xgen", internal: true },
     { label: "GENSER", href: "https://genser.ai/" },
     { label: "GELATTO", href: "https://gelatto.jp/" },
     { label: "GROOBEE", href: "https://groobee.net/" },
