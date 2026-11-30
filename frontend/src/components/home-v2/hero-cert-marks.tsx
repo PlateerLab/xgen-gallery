@@ -21,6 +21,7 @@ export function HeroCertMarks({ locale, variant = "home", compact = false }: { l
             src: "/gs-seal.png",
             w: 394,
             h: 264,
+            badge: false,
             alt: ko ? "XGEN GS 인증 1등급 마크" : "XGEN GS certification Grade 1 mark",
             title: ko ? "GS 인증 1등급" : "GS Grade 1",
             sub: product
@@ -29,9 +30,11 @@ export function HeroCertMarks({ locale, variant = "home", compact = false }: { l
         },
         {
             key: "am",
-            src: "/cert/ai-master-mark.png",
-            w: 113,
-            h: 118,
+            // 제품 페이지는 QR·인증번호가 들어간 AI-MASTER 배지(자체 남색 바탕)를 쓴다. 메인용은 기존 마크 유지.
+            src: product ? "/cert/ai-master-badge.webp" : "/cert/ai-master-mark.png",
+            w: product ? 254 : 113,
+            h: product ? 144 : 118,
+            badge: product,
             alt: ko ? "XGEN AI-MASTER 인증 마크" : "XGEN AI-MASTER certification mark",
             title: "AI-MASTER",
             sub: product
@@ -50,10 +53,16 @@ export function HeroCertMarks({ locale, variant = "home", compact = false }: { l
         >
             {items.map((it, i) => (
                 <span key={it.key} className={`flex min-w-0 items-center gap-2 sm:gap-3 ${i > 0 ? "border-l border-white/15 pl-3 sm:pl-6" : ""}`}>
-                    <span className="flex h-10 flex-none items-center justify-center rounded-lg bg-white px-1 sm:h-12 sm:px-1.5">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={it.src} alt={it.alt} width={it.w} height={it.h} className="h-7 w-auto sm:h-9" />
-                    </span>
+                    {it.badge ? (
+                        // 배지는 자체 남색 바탕·둥근 모서리가 있어 흰 판 없이 GS 흰 판과 같은 높이(h-10/sm:h-12)로 둔다.
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={it.src} alt={it.alt} width={it.w} height={it.h} className="h-10 w-auto flex-none sm:h-12" />
+                    ) : (
+                        <span className="flex h-10 flex-none items-center justify-center rounded-lg bg-white px-1 sm:h-12 sm:px-1.5">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img src={it.src} alt={it.alt} width={it.w} height={it.h} className="h-7 w-auto sm:h-9" />
+                        </span>
+                    )}
                     <span className="min-w-0 leading-tight">
                         <span className="block whitespace-nowrap text-[13px] font-semibold text-white sm:text-[14px]">{it.title}</span>
                         <span className={`mt-0.5 text-[12.5px] ${product ? (it.key === "am" ? "block font-medium text-[#5fd0ff]" : "block text-white/65") : "hidden text-white/60 sm:block"}`}>{it.sub}</span>
