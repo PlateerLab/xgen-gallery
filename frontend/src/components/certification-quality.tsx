@@ -1,9 +1,12 @@
 import Link from "next/link";
-import { BadgeCheck, Check, ArrowRight, FileText } from "lucide-react";
-import { getAllPosts } from "@/lib/blog";
+import { BadgeCheck, Check, ArrowRight, FileText, Newspaper } from "lucide-react";
+import { getAllPosts, getPost } from "@/lib/blog";
 import { XGEN_GS_CERTIFICATION, XGEN_AI_MASTER_CERTIFICATION } from "@/lib/certifications";
 import { localeHref } from "@/lib/locale-path";
 import type { Locale } from "@/lib/i18n";
+
+/** AI-MASTER 인증 소식글(제품 소식) slug */
+const AI_MASTER_POST_SLUG = "ai-master-certification";
 
 const T: Record<
     Locale,
@@ -21,6 +24,7 @@ const T: Record<
         amBody: string;
         amFacts: string[];
         amCertLink: string;
+        amPostLink: string;
         dateLabel: string;
         compareTitle: string;
         compare: { name: string; q: string; scope: string }[];
@@ -44,6 +48,7 @@ const T: Record<
             "평가 방식: 문서·시험·데이터 기반 정량 평가, 시험기관 기술 검증과 전문가 심의",
         ],
         amCertLink: "인증서 보기",
+        amPostLink: "인증 소식 읽기",
         dateLabel: "인증일",
         compareTitle: "두 인증이 확인하는 것",
         compare: [
@@ -77,6 +82,7 @@ const T: Record<
             "Method: quantitative assessment from documents, tests, and data, with technical verification by a testing lab and expert review",
         ],
         amCertLink: "View certificate",
+        amPostLink: "Read the announcement",
         dateLabel: "Certified",
         compareTitle: "What each certification checks",
         compare: [
@@ -119,6 +125,8 @@ export function CertificationQuality({
     const gsChips = t.gsChips;
     const aiMasterFacts = t.amFacts;
     const am = XGEN_AI_MASTER_CERTIFICATION;
+    // AI-MASTER 인증 소식글. 운영에서 draft 인 동안은 getPost 가 null 이라 링크를 숨긴다 — 발행되면 자동으로 노출.
+    const amPost = getPost(AI_MASTER_POST_SLUG, locale);
 
     return (
         <div>
@@ -236,16 +244,28 @@ export function CertificationQuality({
                     ))}
                 </ul>
 
-                <a
-                    href={am.cert}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group mt-auto inline-flex w-fit items-center gap-2 pt-5 text-[14px] font-semibold text-[#2461d8] hover:underline"
-                >
-                    <FileText className="h-4 w-4" />
-                    {t.amCertLink}
-                    <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
-                </a>
+                <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-2 pt-5">
+                    <a
+                        href={am.cert}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group inline-flex w-fit items-center gap-2 text-[14px] font-semibold text-[#2461d8] hover:underline"
+                    >
+                        <FileText className="h-4 w-4" />
+                        {t.amCertLink}
+                        <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                    </a>
+                    {amPost && (
+                        <Link
+                            href={localeHref(locale, `/blog/${amPost.slug}`)}
+                            className="group inline-flex w-fit items-center gap-2 text-[14px] font-semibold text-[#2461d8] hover:underline"
+                        >
+                            <Newspaper className="h-4 w-4" />
+                            {t.amPostLink}
+                            <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                        </Link>
+                    )}
+                </div>
             </div>
         </div>
 
