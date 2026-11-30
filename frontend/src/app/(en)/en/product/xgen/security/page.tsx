@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
     title: "XGEN Security & Governance — On-premise, controls, certification",
     description:
-        "On-premise and air-gapped deployment, permission, dual-approval and audit controls, GS certification grade 1 and the AI quality policy.",
+        "On-premise and air-gapped deployment, permission, dual-approval and audit controls, GS certification grade 1, AI-MASTER certification and the AI quality policy.",
     path: "/product/xgen/security",
     locale: "en",
 });

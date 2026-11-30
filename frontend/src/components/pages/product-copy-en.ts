@@ -23,7 +23,7 @@ export const PRODUCT_EN = {
 
     trust: [
         ["GS certification, Grade 1", "National quality certification · TTA"],
-        ["AI-MASTER", "AI reliability certification in progress"],
+        ["AI-MASTER", "AI reliability certification awarded"],
         ["On-premise · air-gapped", "Air-gap deployment supported"],
         ["Deployed at Jeju Bank and others", "Finance · public sector · commerce"],
     ] as [string, string][],
@@ -399,7 +399,7 @@ export const PRODUCT_EN = {
     govMore: "Explore the security and governance architecture",
     certTitle: "National quality and reliability certification",
     certLead:
-        "XGEN has been awarded Grade 1 GS certification and is undergoing AI-MASTER, the AI reliability certification. Accredited third-party laboratories verify the product's quality and reliability.",
+        "XGEN has been awarded Grade 1 GS software quality certification and AI-MASTER AI reliability certification. Third parties verified both the product's quality and the way its AI is built and managed.",
     certNote:
         "Reviewing security, regulatory, or procurement requirements? We will work through the architecture and controls against your requirements with you.",
     certCta: "Discuss security requirements",

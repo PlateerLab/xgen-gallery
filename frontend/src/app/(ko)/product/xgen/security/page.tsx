@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
     title: "XGEN 보안·거버넌스 — 온프레미스·통제·인증",
     description:
-        "XGEN의 온프레미스·망분리 구성, 권한·이중 승인·감사 로그 등 AI 거버넌스 통제, GS인증 1등급과 AI 품질 방침을 확인하세요.",
+        "XGEN의 온프레미스·망분리 구성, 권한·이중 승인·감사 로그 등 AI 거버넌스 통제, GS인증 1등급·AI-MASTER 인증과 AI 품질 방침을 확인하세요.",
     path: "/product/xgen/security",
 });
 

@@ -56,7 +56,7 @@ import { XgenAgentInterop } from "@/components/product-xgen/agent-interop";
 /** 히어로 직후 트러스트 바 — 인증·운영·도입 실적(대외 공개 사실만). */
 const TRUST: { icon: LucideIcon; label: string; sub: string }[] = [
     { icon: BadgeCheck, label: "GS인증 1등급", sub: "국가 공인 품질인증 · TTA" },
-    { icon: ShieldCheck, label: "AI-MASTER", sub: "AI 신뢰성 인증 진행 중" },
+    { icon: ShieldCheck, label: "AI-MASTER", sub: "AI 신뢰성 인증 획득" },
     { icon: Server, label: "온프레미스 · 망분리", sub: "Air-gap 배포 지원" },
     { icon: Building2, label: "제주은행 등 도입", sub: "금융 · 공공 · 커머스" },
 ];
@@ -1118,7 +1118,7 @@ export function ProductPageContent({ locale, view = "overview" }: { locale: Loca
                                 {en ? E.certTitle : "국가 공인 품질·신뢰성 인증"}
                             </h2>
                             <p className="mx-auto mt-4 max-w-2xl text-center text-[16px] leading-relaxed text-[var(--color-ink-muted)]">
-                                {en ? E.certLead : "XGEN은 GS인증 1등급을 획득했고, AI 신뢰성 인증(AI-MASTER) 시험을 받고 있습니다. 제3자 시험기관이 제품의 품질과 신뢰성을 검증합니다."}
+                                {en ? E.certLead : "XGEN은 소프트웨어 품질인증 GS 1등급과 AI 신뢰성 인증 AI-MASTER를 받았습니다. 제품 품질과 AI를 만들고 관리하는 체계를 각각 제3자가 검증했습니다."}
                             </p>
                             <div className="mt-10">
                                 <CertificationQuality locale={locale} />
