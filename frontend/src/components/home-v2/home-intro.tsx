@@ -320,10 +320,10 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
 
     // 04 · 검증 — 신뢰 근거
     const trust: (Card & { fn?: number; value: string })[] = [
+        { value: "AI-MASTER", title: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea for AI platforms", desc: ko ? `AI 신뢰성 인증 · 인증번호 ${XGEN_AI_MASTER_CERTIFICATION.no}` : `AI reliability certification · No. ${XGEN_AI_MASTER_CERTIFICATION.no}`, href: h("/product/xgen/security#certification"), cta: ko ? "인증 내용" : "Details" },
         { value: ko ? "GS 1등급" : "GS Grade 1", title: ko ? "제3자 품질 인증" : "Third-party certification", desc: ko ? `XGEN · 인증번호 ${XGEN_GS_CERTIFICATION.no}` : `XGEN · No. ${XGEN_GS_CERTIFICATION.no}`, href: h("/product/xgen/security#certification"), cta: ko ? "인증 내용" : "Details" },
         { value: ko ? "보안 재검증" : "Re-test", title: ko ? "공격자 시선의 침투 테스트" : "Attacker-view pentesting", desc: ko ? "격리 환경에서 권한 통제를 다시 확인" : "Access controls re-checked in isolation", href: h("/security-and-governance#attacker-view"), cta: ko ? "검증 결과" : "Results", fn: 3 },
         { value: ko ? "실증 데모" : "Demos", title: ko ? "실제 화면으로 보는 업무 흐름" : "Workflows on real screens", desc: ko ? "제품 시연과 업무 시나리오 영상" : "Product walkthroughs and scenario videos", href: h("/proof-in-action"), cta: ko ? "영상 보기" : "Watch" },
-        { value: "AI-MASTER", title: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea for AI platforms", desc: ko ? `AI 신뢰성 인증 · 인증번호 ${XGEN_AI_MASTER_CERTIFICATION.no}` : `AI reliability certification · No. ${XGEN_AI_MASTER_CERTIFICATION.no}`, href: h("/product/xgen/security#certification"), cta: ko ? "인증 내용" : "Details" },
     ];
 
     // 05 · 도입 — 방식과 지원
