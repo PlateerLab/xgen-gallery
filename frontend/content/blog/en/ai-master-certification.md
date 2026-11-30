@@ -34,8 +34,12 @@ Through this work, Plateer systematized the manuals, procedures, and work instru
 - **Documented basis for adoption**: When you need to explain why an AI solution was selected in internal reporting or audits, the results of an external assessment can be kept as part of the supporting record.
 - **Built-in controls**: XGEN assesses each agent's risk level and requires approval before the agent goes live. During operation, it blocks personal data from being sent externally, raises alerts on anomalies, and allows an agent to be stopped immediately when needed. Customers manage the risk grades and approval history of their own agents.
 
-## Scope and limitations
+## Certification scope and ongoing quality management
 
-The certification covers XGEN and Plateer's quality management system for developing and operating it. Agents, data, and operating policies configured separately for a customer's environment are not automatically included. These are reviewed jointly with the customer, against the customer's own criteria, during implementation.
+This AI-MASTER certification covers XGEN and Plateer's AI quality management system for developing and operating it.
 
-Following certification, Plateer will continue to operate the certified system and manage XGEN's quality and AI trustworthiness, including safety, controllability, and accountability. Certification details are available on [XGEN Security & Certification](/en/product/xgen/security#certification).
+AI agents, data, and operating policies configured for each customer vary with that customer's work environment and requirements, so they are not automatically included in the scope of this certification. These are reviewed together during each customer's implementation, against its security and operating standards.
+
+After certification, Plateer will continue to operate and improve its AI quality management system, strengthening XGEN's quality, safety, controllability, and accountability.
+
+Details on certification and the security framework are available on the [XGEN Security & Certification page](/en/product/xgen/security#certification).
