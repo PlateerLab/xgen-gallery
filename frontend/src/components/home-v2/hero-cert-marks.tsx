@@ -4,7 +4,7 @@ import type { Locale } from "@/lib/i18n";
 import { localeHref } from "@/lib/locale-path";
 
 /**
- * 메인 히어로 1번 슬라이드(XGEN) 키 비주얼 아래 인증 마크 띠 — GS 1등급 · AI-MASTER.
+ * 메인 히어로 1번 슬라이드(XGEN) 키 비주얼 아래 인증 마크 띠 — AI-MASTER · GS 1등급.
  * 두 마크 모두 남색 계열 원본이라 검정 바탕에서는 묻힌다. 색을 바꾸지 않고(인증 마크 원형 유지)
  * 작은 흰 판 위에 올려 어두운 히어로에서도 읽히게 한다. 띠 전체가 인증 상세로 가는 링크다.
  * 배경판 없이 키 비주얼 위에 바로 올린다. 글자는 옅은 그림자로 밝은 영상 구간에서도 읽히게 하고,
@@ -37,8 +37,8 @@ export function HeroCertMarks({ locale, variant = "home" }: { locale: Locale; va
                 : (ko ? "AI 신뢰성 인증" : "AI reliability certification"),
         },
     ];
-    // 제품 페이지(/product/xgen)는 AI-MASTER를 앞에 두고, 홍보 카피(국내 최초)가 모바일에서도 보이게 한다.
-    const items = product ? [base[1], base[0]] : base;
+    // 메인·제품 페이지 모두 AI-MASTER를 앞에 둔다. 제품 페이지는 홍보 카피(국내 최초)가 모바일에서도 보이게 한다.
+    const items = [base[1], base[0]];
 
     return (
         <Link
