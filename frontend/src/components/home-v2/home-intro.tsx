@@ -573,7 +573,7 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
                         {proof.map((x, i) => (
                             <Rise key={x.label} delay={i * 90} className="border-l border-white/20 pl-5">
                                 <dt className="text-[13px] text-white/65">{x.label}</dt>
-                                <dd className="mt-1 text-[24px] font-semibold tracking-tight text-white">
+                                <dd className={`mt-1 text-[24px] font-semibold tracking-tight ${x.value === "AI-MASTER" ? "text-[#5fd0ff]" : "text-white"}`}>
                                     {i === 0 ? (
                                         <>
                                             <Num value={1086} />
