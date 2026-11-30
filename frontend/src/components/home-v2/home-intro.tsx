@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ChevronRight, ArrowUpRight } from "lucide-react";
-import { TOOLS } from "@/lib/tools";
 import { HeroSlider } from "@/components/home-v2/hero-slider";
 import { RedTeamVisual } from "@/components/home-v2/redteam-visual";
 import { CommerceVisual } from "@/components/home-v2/commerce-visual";
@@ -15,7 +14,7 @@ import { InlinePromoBand } from "@/components/product-xgen/inline-promo-band";
 import { NewsTabs, type NewsItem } from "@/components/home-v2/news-tabs";
 import { Rise, Num, ChallengeExplorer, IndustryPanels, StepTrack } from "@/components/home-v2/journey-motion";
 import { PRODUCT_PROFILES } from "@/lib/product-profiles";
-import { XGEN_GS_CERTIFICATION } from "@/lib/certifications";
+import { XGEN_GS_CERTIFICATION, XGEN_AI_MASTER_CERTIFICATION } from "@/lib/certifications";
 import { INDUSTRIES, CASE_STATUS_EN, type CaseStudy, type IndustryKey } from "@/lib/customers";
 import { localeHref } from "@/lib/locale-path";
 import type { Locale } from "@/lib/i18n";
@@ -189,7 +188,6 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
     const more = ko ? "자세히 알아보기" : "Learn more";
     const trial = ko ? "XGEN 무료로 체험하기" : "Try XGEN free";
     const contact = ko ? "도입 상담" : "Talk to us";
-    const libCount = TOOLS.length;
 
     // 섹션 순서 = B2B 구매 여정(문제 정의 → 탐색 → 적용 범위 → 검증 → 도입 → 관계 유지)
     const sections = [
@@ -205,7 +203,7 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
         { value: ko ? "1,086개사" : "1,086", label: ko ? "플래티어와 함께하는 고객사" : "Companies working with Plateer", sub: ko ? "플래티어 전체 고객 기준" : "Across Plateer" },
         { value: ko ? "GS 1등급" : "GS Grade 1", label: ko ? "국가 공인 품질인증 (XGEN)" : "Certified quality (XGEN)", sub: `${ko ? "인증번호" : "No."} ${XGEN_GS_CERTIFICATION.no}` },
         { value: "On-prem", label: ko ? "온프레미스·망분리 구성" : "On-prem & air-gapped", sub: ko ? "고객사 인프라 안에서 운영" : "Runs in your infrastructure" },
-        { value: `${libCount}`, label: ko ? "공개 라이브러리" : "Public libraries", sub: ko ? "라이선스는 라이브러리별 상이" : "Licenses vary by library" },
+        { value: "AI-MASTER", label: ko ? "AI 신뢰성 인증 (XGEN)" : "AI reliability certification (XGEN)", sub: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea in the AI platform category" },
     ];
 
     // 01 · 문제 정의 — 방문자의 과제에서 출발해 제품·솔루션으로 보낸다
@@ -324,7 +322,7 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
         { value: ko ? "GS 1등급" : "GS Grade 1", title: ko ? "제3자 품질 인증" : "Third-party certification", desc: ko ? `XGEN · 인증번호 ${XGEN_GS_CERTIFICATION.no}` : `XGEN · No. ${XGEN_GS_CERTIFICATION.no}`, href: h("/product/xgen/security#certification"), cta: ko ? "인증 내용" : "Details" },
         { value: ko ? "보안 재검증" : "Re-test", title: ko ? "공격자 시선의 침투 테스트" : "Attacker-view pentesting", desc: ko ? "격리 환경에서 권한 통제를 다시 확인" : "Access controls re-checked in isolation", href: h("/security-and-governance#attacker-view"), cta: ko ? "검증 결과" : "Results", fn: 3 },
         { value: ko ? "실증 데모" : "Demos", title: ko ? "실제 화면으로 보는 업무 흐름" : "Workflows on real screens", desc: ko ? "제품 시연과 업무 시나리오 영상" : "Product walkthroughs and scenario videos", href: h("/proof-in-action"), cta: ko ? "영상 보기" : "Watch" },
-        { value: `${libCount}`, title: ko ? "연구·공개 라이브러리" : "Research & libraries", desc: ko ? "아키텍처·연구 과제와 공개 라이브러리" : "Architecture, research, and public libraries", href: h("/technology"), cta: ko ? "테크놀로지" : "Technology" },
+        { value: "AI-MASTER", title: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea for AI platforms", desc: ko ? `AI 신뢰성 인증 · 인증번호 ${XGEN_AI_MASTER_CERTIFICATION.no}` : `AI reliability certification · No. ${XGEN_AI_MASTER_CERTIFICATION.no}`, href: h("/product/xgen/security#certification"), cta: ko ? "인증 내용" : "Details" },
     ];
 
     // 05 · 도입 — 방식과 지원
@@ -577,8 +575,6 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
                                             <Num value={1086} />
                                             {ko ? "개사" : ""}
                                         </>
-                                    ) : i === 3 ? (
-                                        <Num value={libCount} />
                                     ) : (
                                         x.value
                                     )}
@@ -774,7 +770,7 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
                                 <Link href={t.href} className="group relative flex h-full flex-col bg-[#0e1730] p-7 transition hover:bg-[#13204a]">
                                     <span aria-hidden className="jr-sheen absolute inset-x-0 top-0 h-[2px] origin-left scale-x-0 transition duration-500 group-hover:scale-x-100" />
                                     <p className="text-[30px] font-bold tracking-tight text-white">
-                                        {i === 3 ? <Num value={libCount} /> : t.value}
+                                        {t.value}
                                         {t.fn ? <FnMark n={t.fn} /> : null}
                                     </p>
                                     <h3 className="mt-2 text-[16px] font-semibold text-white">{t.title}</h3>
