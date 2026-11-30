@@ -202,9 +202,9 @@ export function HomeIntro({ locale, cases, hero, feed = [] }: { locale: Locale; 
 
     const proof = [
         { value: ko ? "1,086개사" : "1,086", label: ko ? "플래티어와 함께하는 고객사" : "Companies working with Plateer", sub: ko ? "플래티어 전체 고객 기준" : "Across Plateer" },
+        { value: "AI-MASTER", label: ko ? "AI 신뢰성 인증 (XGEN)" : "AI reliability certification (XGEN)", sub: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea in the AI platform category" },
         { value: ko ? "GS 1등급" : "GS Grade 1", label: ko ? "국가 공인 품질인증 (XGEN)" : "Certified quality (XGEN)", sub: `${ko ? "인증번호" : "No."} ${XGEN_GS_CERTIFICATION.no}` },
         { value: "On-prem", label: ko ? "온프레미스·망분리 구성" : "On-prem & air-gapped", sub: ko ? "고객사 인프라 안에서 운영" : "Runs in your infrastructure" },
-        { value: "AI-MASTER", label: ko ? "AI 신뢰성 인증 (XGEN)" : "AI reliability certification (XGEN)", sub: ko ? "AI 플랫폼 영역에서 국내 최초" : "First in Korea in the AI platform category" },
     ];
 
     // 01 · 문제 정의 — 방문자의 과제에서 출발해 제품·솔루션으로 보낸다
