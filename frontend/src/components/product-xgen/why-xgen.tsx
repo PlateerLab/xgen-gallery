@@ -103,9 +103,9 @@ const COPY = {
         heroTitleA: "‘자율적으로 일하는 AI’를 넘어,",
         heroTitleB: "기업의 통제 아래, 사용자 업무 환경까지 확장해",
         heroTitleC: "스스로 일하고 개선되는 AI Agent",
-        heroSub: "도입에서 멈추지 않고, 운영으로 이어지는 기업 AI",
+        heroSub: "AI 도입을 넘어, 운영을 통해 진화하는 기업 AI",
         heroLead:
-            "XGEN은 기업 AI를 단계적으로 진화시키는 AX Evolution Platform입니다. 한 번 만든 Agent와 지식, 도구, 사용자 피드백을 운영 자산으로 쌓아 다음 업무로 확장합니다.",
+            "XGEN은 기업의 AI 역량을 지속적으로 발전시키는 AX Evolution Platform입니다. Agent와 지식, 도구를 기업의 AI 자산으로 축적하고, Human-in-the-Loop를 기반으로 현업의 경험과 피드백을 지속적인 개선과 업무 확장으로 연결합니다.",
         heroCta1: "데모 요청하기",
         heroCta2: "15일 무료 체험",
         heroStages: ["이해", "실행", "협업", "진화"],
@@ -183,9 +183,9 @@ const COPY = {
         heroTitleA: "Beyond ‘AI that works on its own’,",
         heroTitleB: "under enterprise control, extending into users’ workspaces —",
         heroTitleC: "AI agents that work and improve on their own",
-        heroSub: "Enterprise AI that keeps going after adoption — into operation",
+        heroSub: "Beyond AI adoption — enterprise AI that evolves through operation",
         heroLead:
-            "XGEN is an AX Evolution Platform that grows enterprise AI step by step. Agents, knowledge, tools and user feedback build up as operational assets you extend to the next workload.",
+            "XGEN is an AX Evolution Platform that continuously develops your organization’s AI capabilities. Agents, knowledge and tools accumulate as enterprise AI assets, and a Human-in-the-Loop approach connects frontline experience and feedback to ongoing improvement and the expansion of work.",
         heroCta1: "Request a demo",
         heroCta2: "15-day free trial",
         heroStages: ["Understand", "Execute", "Collaborate", "Evolve"],
