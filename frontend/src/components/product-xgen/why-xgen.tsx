@@ -105,7 +105,7 @@ const COPY = {
         heroTitleC: "스스로 일하고 개선되는 AI Agent",
         heroSub: "도입에서 멈추지 않고, 운영으로 이어지는 기업 AI",
         heroLead:
-            "XGEN은 기업 AI를 단계적으로 진화시키는 AX Evolution Platform입니다. 한 번 만든 Agent와 지식, 도구를 운영 자산으로 쌓아 다음 업무로 확장합니다.",
+            "XGEN은 기업 AI를 단계적으로 진화시키는 AX Evolution Platform입니다. 한 번 만든 Agent와 지식, 도구, 사용자 피드백을 운영 자산으로 쌓아 다음 업무로 확장합니다.",
         heroCta1: "데모 요청하기",
         heroCta2: "15일 무료 체험",
         heroStages: ["이해", "실행", "협업", "진화"],
@@ -185,7 +185,7 @@ const COPY = {
         heroTitleC: "AI agents that work and improve on their own",
         heroSub: "Enterprise AI that keeps going after adoption — into operation",
         heroLead:
-            "XGEN is an AX Evolution Platform that grows enterprise AI step by step. Agents, knowledge and tools you build become operational assets you extend to the next workload.",
+            "XGEN is an AX Evolution Platform that grows enterprise AI step by step. Agents, knowledge, tools and user feedback build up as operational assets you extend to the next workload.",
         heroCta1: "Request a demo",
         heroCta2: "15-day free trial",
         heroStages: ["Understand", "Execute", "Collaborate", "Evolve"],
