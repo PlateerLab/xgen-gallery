@@ -100,9 +100,9 @@ function Reveal({ children, delay = 0, className = "" }: { children: React.React
 const COPY = {
     ko: {
         heroEyebrow: "XGEN · 기업형 에이전틱 AI 플랫폼",
-        heroTitleA: "‘자율적으로 일하는 AI’를 넘어,",
+        heroTitleA: "‘자율적으로 일하는 AI’를\u00a0넘어,",
         heroTitleB: "기업의 통제 아래, 사용자 업무 환경까지 확장해",
-        heroTitleC: "스스로 일하고 개선되는 AI Agent",
+        heroTitleC: "스스로 일하고 개선되는\n기업형 에이전틱 AI 플랫폼, XGEN",
         heroSub: "AI 도입을 넘어, 운영을 통해 진화하는 기업 AI",
         heroLead:
             "XGEN은 기업의 AI 역량을 지속적으로 발전시키는 AX Evolution Platform입니다. Agent와 지식, 도구를 기업의 AI 자산으로 축적하고, Human-in-the-Loop를 기반으로 현업의 경험과 피드백을 지속적인 개선과 업무 확장으로 연결합니다.",
@@ -182,7 +182,7 @@ const COPY = {
         heroEyebrow: "XGEN · Enterprise Agentic AI Platform",
         heroTitleA: "Beyond ‘AI that works on its own’,",
         heroTitleB: "under enterprise control, extending into users’ workspaces —",
-        heroTitleC: "AI agents that work and improve on their own",
+        heroTitleC: "The enterprise agentic AI platform\nthat works and improves\non its own, XGEN",
         heroSub: "Beyond AI adoption — enterprise AI that evolves through operation",
         heroLead:
             "XGEN is an AX Evolution Platform that continuously develops your organization’s AI capabilities. Agents, knowledge and tools accumulate as enterprise AI assets, and a Human-in-the-Loop approach connects frontline experience and feedback to ongoing improvement and the expansion of work.",
@@ -279,57 +279,46 @@ export function WhyXgenHero({ locale }: { locale: Locale }) {
             data-nav-theme="dark"
             className="kv-hero why-hero-tall relative overflow-hidden bg-black text-white"
         >
-            {/* 배경 — 검정 바탕 위 파티클 흐름 (xgen.im 키비주얼) */}
+            {/* 배경 — 가운데 정렬 시안(ai1932). 영상을 히어로 전체에 깔고, 가운데 글자 뒤만 어둡게 눌러 읽히게 한다 */}
             <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-                <div className="absolute inset-0 bg-[radial-gradient(62%_52%_at_50%_40%,rgba(0,0,0,0.58),rgba(0,0,0,0.22)_62%,rgba(0,0,0,0)_100%)]" />
-                <div className="absolute inset-0 bg-[linear-gradient(180deg,#000_0%,rgba(0,0,0,0.35)_16%,rgba(0,0,0,0)_50%,rgba(0,0,0,0.6)_82%,#000_100%)]" />
+                <video className="absolute inset-0 h-full w-full translate-y-8 object-cover lg:translate-y-[60px]" src="/product/why/hero-ai1932.mp4" poster="/product/why/hero-ai1932-poster.jpg" autoPlay muted loop playsInline preload="auto" />
+                <div className="absolute inset-0 bg-[radial-gradient(60%_52%_at_50%_42%,rgba(0,0,0,0.76),rgba(0,0,0,0.48)_62%,rgba(0,0,0,0.22)_100%)]" />
+                <div className="absolute inset-0 bg-[linear-gradient(180deg,#000_0%,rgba(0,0,0,0.3)_16%,rgba(0,0,0,0)_48%,rgba(0,0,0,0.7)_84%,#000_100%)]" />
             </div>
 
-            <div className="kv-fill relative mx-auto flex min-h-[880px] w-full max-w-7xl flex-col items-center px-6 pb-16 lg:pb-12 pt-[calc(var(--nav-h,84px)+64px)] text-center lg:pt-[calc(var(--nav-h,84px)+64px)]">
-                <p className="why-in why-d1 font-mono text-[13px] uppercase tracking-[0.18em] text-white/75 md:text-[14px]">
-                    {t.heroEyebrow}
-                </p>
-                <h1 className="why-in why-d2 mt-5 text-[30px] font-bold leading-[1.2] tracking-tight [word-break:keep-all] md:text-[46px]">
-                    {t.heroTitleA}
-                    <br />
-                    <span className="text-white/85">{t.heroTitleB}</span>
-                    <br />
-                    <span className="bg-gradient-to-r from-[#5fd0ff] via-[#7aa8ff] to-[#b49cff] bg-clip-text text-transparent">
-                        {t.heroTitleC}
-                    </span>
-                </h1>
-                <p className="why-in why-d3 mt-6 text-[18px] font-semibold text-white/90 [word-break:keep-all] md:text-[21px]">{t.heroSub}</p>
-                <p className="why-in why-d4 mt-3 max-w-2xl text-[15.5px] leading-relaxed text-white/65 [word-break:keep-all]">{t.heroLead}</p>
-                <div className="why-in why-d5 mt-9 flex flex-wrap justify-center gap-3">
-                    <Link
-                        href={localeHref(locale, "/contact") + "?type=demo&from=product-hero"}
-                        className="group inline-flex items-center gap-2 rounded-full bg-[linear-gradient(45deg,#00acee_20%,#185aea_80%)] px-6 py-3 text-sm font-semibold text-white shadow-[0_8px_24px_-6px_rgba(47,123,255,0.55)] transition hover:brightness-110"
-                    >
-                        {t.heroCta1}
-                        <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
-                    </Link>
-                    <Link
-                        href={localeHref(locale, "/xgen-trial")}
-                        className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-white/90 transition hover:border-white/60 hover:text-white"
-                    >
-                        {t.heroCta2}
-                    </Link>
-                </div>
-
-                {/* AX 진화 4단계 — 파티클 띠의 색 흐름(회색→노랑→보라→시안)과 같은 순서로 순환 */}
-                {/* 물결 띠 — 데모 요청하기 버튼과 4단계 바 사이 정중앙에 XGEN */}
-                <div className="why-in why-d5 relative mt-10 flex min-h-[220px] w-full max-w-5xl flex-1 flex-col items-center justify-center sm:min-h-[300px] lg:min-h-[200px]">
-                    <div aria-hidden className="why-band pointer-events-none absolute left-1/2 top-1/2 h-[260px] w-screen -translate-x-1/2 -translate-y-1/2 sm:h-[360px] lg:h-[440px]">
-                        <video className="h-full w-full object-cover" src="/product/why/hero-td310-aurora.mp4" poster="/product/why/hero-td310-aurora-poster.jpg" autoPlay muted loop playsInline preload="auto" />
+            <div className="kv-fill relative mx-auto flex min-h-[880px] w-full max-w-7xl flex-col items-center px-6 pb-14 pt-[calc(var(--nav-h,84px)+56px)] text-center lg:pb-12">
+                <div className="flex w-full flex-1 flex-col items-center justify-center">
+                    <h1 className="why-in why-d2 [word-break:keep-all]">
+                        <span className="block text-[30px] font-semibold leading-[1.15] tracking-[-0.025em] text-white/90 sm:text-[44px] lg:whitespace-nowrap lg:text-[52px]">{t.heroTitleA}</span>
+                        <span className="mx-auto mt-3 block bg-gradient-to-r from-[#5fd0ff] via-[#7aa8ff] to-[#b49cff] bg-clip-text pb-1 text-[30px] font-bold leading-[1.15] tracking-[-0.025em] text-transparent sm:text-[44px] lg:w-max lg:whitespace-pre lg:text-[52px]">
+                            {t.heroTitleC}
+                        </span>
+                    </h1>
+                    <p className="why-in why-d3 mt-6 text-[17px] font-semibold text-white/90 [word-break:keep-all] sm:text-[20px]">{t.heroSub}</p>
+                    <p className="why-in why-d4 mt-3 max-w-2xl text-[15px] leading-relaxed text-white/70 [word-break:keep-all] sm:text-[16px]">{t.heroLead}</p>
+                    <div className="why-in why-d5 mt-8 flex flex-wrap justify-center gap-3">
+                        <Link
+                            href={localeHref(locale, "/contact") + "?type=demo&from=product-hero"}
+                            className="group inline-flex items-center gap-2 rounded-full bg-[linear-gradient(45deg,#00acee_20%,#185aea_80%)] px-6 py-3 text-sm font-semibold text-white shadow-[0_8px_24px_-6px_rgba(47,123,255,0.55)] transition hover:brightness-110"
+                        >
+                            {t.heroCta1}
+                            <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                        </Link>
+                        <Link
+                            href={localeHref(locale, "/xgen-trial")}
+                            className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-white/90 transition hover:border-white/60 hover:text-white"
+                        >
+                            {t.heroCta2}
+                        </Link>
                     </div>
-                    <p className="why-band-word why-band-in relative select-none text-[64px] font-black leading-none tracking-[-0.03em] sm:text-[88px] lg:text-[112px]">XGEN</p>
-                    {/* 인증 마크 띠 — XGEN 로고 바로 아래, 화면 양 끝까지 가는 어두운 반투명 띠. 로고가 떠오른 뒤(why-cert-in) 이어서 나타난다 */}
-                    <div className="why-cert-in relative z-10 mx-[calc(50%-50vw)] mt-5 w-screen bg-[#070b1a]/60 shadow-[0_12px_40px_-12px_rgba(3,7,18,0.7)] backdrop-blur-md sm:mt-6">
+                    {/* 인증 마크 — 버튼 다음에 이어서 떠오른다(가운데 정렬은 공용 컴포넌트 기본값) */}
+                    <div className="why-cert-in mt-12 w-full sm:mt-16 lg:mt-20" style={{ animationDelay: "1s" }}>
                         <HeroCertMarks locale={locale} variant="product" compact />
                     </div>
                 </div>
 
-                <div className="why-in why-d5 mt-8 grid w-full max-w-4xl grid-cols-4 gap-2">
+                {/* AX 진화 4단계 — 첫 화면 맨 아래 */}
+                <div className="why-in why-d5 mt-10 grid w-full max-w-4xl grid-cols-4 gap-2">
                     {t.heroStages.map((s, i) => (
                         <div key={s} className="flex flex-col items-center gap-2">
                             <span
