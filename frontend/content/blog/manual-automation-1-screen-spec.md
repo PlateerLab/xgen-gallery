@@ -4,7 +4,8 @@ description: "화면 코드가 머지되면 매뉴얼의 글과 그림도 따라
 date: "2026-12-03"
 cover: /blog/manual-automation-1-screen-spec.png
 thumb: /blog/manual-automation-1-screen-spec.png
-author: "Plateer AI Labs"
+author: "심효진"
+authorGithub: "hyojin-shj"
 category: "Tech Note"
 tags: ["매뉴얼 자동화", "화면 명세", "문서 자동화", "XGEN"]
 draft: false
