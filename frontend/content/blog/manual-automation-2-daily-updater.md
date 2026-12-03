@@ -4,7 +4,8 @@ description: "화면 명세를 받아 매일 아침 바뀐 구간의 글만 다�
 date: "2026-12-03"
 cover: /blog/manual-automation-2-daily-updater.png
 thumb: /blog/manual-automation-2-daily-updater.png
-author: "Plateer AI Labs"
+author: "심효진"
+authorGithub: "hyojin-shj"
 category: "Tech Note"
 tags: ["매뉴얼 자동화", "문서 자동화", "화면 캡처", "XGEN"]
 draft: false
