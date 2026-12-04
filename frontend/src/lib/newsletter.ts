@@ -612,7 +612,7 @@ const vol6: Issue = {
     {
       title: "플래티어 AI랩스 · 테크노트",
       subtitle: "10월 기술 콘텐츠 · 7편",
-      href: "/blog/xgen-journey-1-geny",
+      href: "/blog",
       body: "10월에는 기술 콘텐츠 7편을 발행했습니다. XGEN의 발전 과정을 Geny·Orka·Plex·자기 개선 네 편으로 정리한 ‘XGEN의 여정’ 시리즈, LLM이 답변을 넘어 실제 작업을 실행하는 원리를 다룬 ‘LLM 인사이드’ 5편, 에이전트가 직접 만든 도구 이야기, 개발자부터 현업까지 하나의 AI 플랫폼으로 연결하는 방법을 다룬 글입니다.",
       figure: {
         src: "/newsletter/vol-6/labs-blog-journey.jpg",

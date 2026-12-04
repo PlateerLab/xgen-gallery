@@ -9,7 +9,7 @@ kicker: "XGEN의 여정 · 2/4"
 tags: ["XGEN", "Geny", "Orka", "Plex", "플랫폼 로드맵"]
 cover: "/blog/xgen-journey-2-orca.svg"
 thumb: "/blog/xgen-journey-2-orca-thumb.svg"
-draft: false
+draft: true
 ---
 
 회사별 업무 규칙을 명세로 만들고 도구 생성과 검증으로 연결하는 과정을 재직증명서 사례와 함께 살펴봅니다.

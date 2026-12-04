@@ -9,7 +9,7 @@ kicker: "XGEN의 여정 · 4/4"
 tags: ["XGEN", "Geny", "Orka", "Plex", "플랫폼 로드맵"]
 cover: "/blog/xgen-journey-4-evolution.svg"
 thumb: "/blog/xgen-journey-4-evolution-thumb.svg"
-draft: false
+draft: true
 ---
 
 실행 기록이 검증과 재사용으로 이어지는 자기 개선 루프, 구독 모델과 플래티어의 역할을 정리합니다.

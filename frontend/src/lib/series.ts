@@ -21,6 +21,8 @@ export interface SeriesDef {
     coverEn?: string;
     match: RegExp;
     order: RegExp;
+    /** true 면 목록·시리즈 화면·사이트맵에서 통째로 뺀다(운영 블라인드). */
+    hidden?: boolean;
 }
 
 /** 로케일에 맞는 시리즈 문구를 고른다. */
@@ -42,7 +44,7 @@ export function seriesCopy(def: SeriesDef, en: boolean) {
           };
 }
 
-export const SERIES: SeriesDef[] = [
+const ALL_SERIES: SeriesDef[] = [
     {
         key: "xgen-journey",
         title: "모든 일이 XGEN에서 시작되는 회사를 꿈꾸며",
@@ -56,6 +58,8 @@ export const SERIES: SeriesDef[] = [
         cover: "/blog/series-xgen-journey.svg",
         match: /^xgen-journey-/,
         order: /^xgen-journey-(\d+)-/,
+        // 2026-12-04 운영 블라인드 — 글 4편도 draft:true. 다시 열 때 둘 다 되돌린다.
+        hidden: true,
     },
     {
         key: "llm-field-notes",
@@ -130,6 +134,8 @@ export const SERIES: SeriesDef[] = [
         order: /^ontology-journey-(\d+)-/,
     },
 ];
+
+export const SERIES: SeriesDef[] = ALL_SERIES.filter((s) => !s.hidden);
 
 export function seriesOf(slug: string): SeriesDef | null {
     return SERIES.find((s) => s.match.test(slug)) ?? null;

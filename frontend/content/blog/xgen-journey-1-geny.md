@@ -9,7 +9,7 @@ kicker: "XGEN의 여정 · 1/4"
 tags: ["XGEN", "Geny", "Orka", "Plex", "플랫폼 로드맵"]
 cover: "/blog/xgen-journey-1-geny.svg"
 thumb: "/blog/xgen-journey-1-geny-thumb.svg"
-draft: false
+draft: true
 ---
 
 시스템이 도구가 되는 변화와 Geny의 실행 기반, 제품과 실험실의 관계를 살펴봅니다.

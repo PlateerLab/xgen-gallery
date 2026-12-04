@@ -9,7 +9,7 @@ kicker: "XGEN의 여정 · 3/4"
 tags: ["XGEN", "Geny", "Orka", "Plex", "플랫폼 로드맵"]
 cover: "/blog/xgen-journey-3-plex.svg"
 thumb: "/blog/xgen-journey-3-plex-thumb.svg"
-draft: false
+draft: true
 ---
 
 Editable XGEN의 맞춤화 구조와 연결의 확장, 변화 속에서도 지켜야 할 경계를 이야기합니다.
